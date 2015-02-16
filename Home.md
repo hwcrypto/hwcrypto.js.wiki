@@ -15,6 +15,9 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
   - Google Native Client
   - localhost-services
 
+## Deliverable 3 - Sample applications
+- that demonstrate the "give signature" operation with at least Estonian eID, but also: Finnish, Latvian, Belgian, Spanish, Portuguese.
+ 
 ## On-host components
 - Some "native" code needs to be present on the host platform for talking to the hardware, be it a browser plugin or local web service or something else. The implementation details are left to component developers but generic implementation suggestions are given and the adapter framework described. The purpose of the API is to provide for "portable code".
 
