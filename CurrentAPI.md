@@ -10,8 +10,6 @@ Returns the version of the native plugin.
 - returns
  - String: version string of the plugin (informative only)
 
-
-
 ### `plugin.getCertificate()`
 
 Native plugin displays a certificate selection window where the user can select the certificate he/she would like to use on the website. Certificates are listed from a pre-configured PKCS#11 module or Windows certificate store.
@@ -32,7 +30,7 @@ Signs the `hash` with the certificate with the specified `id`.
  - String: resulting signature, represented as a hex string
 
 
-## Chrome Native Client extension
+# Chrome Native Client extension
 Native Client provides the same API but with success/failure callbacks appended to functions and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
 - assuming `plugin = IdCardPluginHandler('est')`
  - `plugin.getVersion(success, failure)`
