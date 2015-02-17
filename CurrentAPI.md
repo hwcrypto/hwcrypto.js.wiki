@@ -44,3 +44,8 @@ Native Client provides the same API but with success/failure callbacks appended 
  - `plugin.getVersion(success, failure)`
  - `plugin.getCertificate(success, failure)`
  - `plugin.sign(id, hash, success, failure)`
+
+
+# Background reading:
+- http://www.firebreath.org/display/documentation/Browser+Plugins+in+a+post-NPAPI+world
+- http://www.chromium.org/developers/npapi-deprecation
