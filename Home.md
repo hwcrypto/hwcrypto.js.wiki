@@ -22,9 +22,9 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - like the [Finnish implementation](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf))
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
   - APDU interfaces
-    - [WebCard](https://github.com/cardid/WebCard) ?
+    - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
   - Other 
-    - [SignWise plugin](https://www.signwise.me/p/about/plugin) ?
+    - [SignWise plugin](https://www.signwise.me/p/about/plugin) (application/x-signwiseplugin)?
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
