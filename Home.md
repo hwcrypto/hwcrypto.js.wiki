@@ -16,6 +16,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
   - IE BHO
   - Google Native Client (chrome-token-signing)
   - localhost-services (TBD)
+  - See [[CurrentAPI]]
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
