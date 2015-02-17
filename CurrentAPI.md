@@ -1,5 +1,8 @@
 # Current NPAPI plugins
-## `plugin.getVersion()`
+- As implemented by: https://github.com/open-eid/browser-token-signing
+- Synchronous interface
+
+### `plugin.getVersion()`
 Returns the version of the native plugin.
 
 - arguments
@@ -9,7 +12,7 @@ Returns the version of the native plugin.
 
 
 
-## `plugin.getCertificate()`
+### `plugin.getCertificate()`
 
 Native plugin displays a certificate selection window where the user can select the certificate he/she would like to use on the website. Certificates are listed from a pre-configured PKCS#11 module or Windows certificate store.
 
@@ -19,7 +22,7 @@ Native plugin displays a certificate selection window where the user can select 
  - String: opaque identifier of the user-selected certificate (in real life: md5 of the certificate)
 
 
-## `plugin.sign(id, hash)`
+### `plugin.sign(id, hash)`
 Signs the `hash` with the certificate with the specified `id`.
 
 - arguments
@@ -27,3 +30,11 @@ Signs the `hash` with the certificate with the specified `id`.
  - String `hash`: the hash to be signed, represented as a hex string
 - returns
  - String: resulting signature, represented as a hex string
+
+
+## Chrome Native Client extension
+Native Client provides the same API but with success/failure callbacks appended to functions and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
+- assuming `plugin = IdCardPluginHandler('est')`
+ - `plugin.getVersion(success, failure)`
+ - `plugin.getCertificate(success, failure)`
+ - `plugin.sign(id, hash, success, failure)`
