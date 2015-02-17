@@ -6,9 +6,9 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 1 - JavaScript API
 - as supposed to be used by application developers
-- Described with [WebID](http://www.w3.org/TR/WebIDL)
+- Described with [WebIDL](http://www.w3.org/TR/WebIDL)
 - borrow from WebCryptoAPI to be "similar in spirit"
-- borrow/xtend from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html) 
+- borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html) 
 
 ## Deliverable 2 - Reference implementation
 - A library providing the polyfill for a bunch of existing methods:
