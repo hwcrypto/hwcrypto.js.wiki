@@ -4,19 +4,18 @@
 Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PKI smart card access in modern user agents for daily operations in addition to TSL Client Certificate Authentication: ([signing](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_data_using_a_smart_card), [authentication](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_an_authentication_challenge) etc) which are not in scope fro WebCryptoAPI. This means a modern, asynchronous ([Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)) API with sufficiently generic yet applicable approach. Relates to [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/) and [WebCrypto.Next](http://www.w3.org/2012/webcrypto/webcrypto-next-workshop/) but is meant for use with existing credentials and existing browsers and due to the nature of centrally issued credentials, ignoring [SOP (Same Origin Policy)](https://www.w3.org/Security/wiki/Same_Origin_Policy). Only use of pre-issued credentials, no provisioning like with [<keygen>](http://www.w3.org/TR/html-markup/keygen.html). The abstraction level exposed to application developer is WebCrytoAPI layer, not [APDU](http://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit) layer.
 
 
-## Deliverable 1 - JavaScript API
+## Deliverable 1 - [[JavaScript API|FutureAPI]]
 - as supposed to be used by application developers
 - Described with [WebIDL](http://www.w3.org/TR/WebIDL)
 - borrow from WebCryptoAPI to be "similar in spirit"
 - borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html) 
 
 ## Deliverable 2 - Reference implementation
-- A library providing the polyfill for a bunch of existing methods:
+- A library providing the polyfill for a bunch of [[existing methods|CurrentAPI]]:
   - NPAPI
   - IE BHO
   - Google Native Client (chrome-token-signing)
   - localhost-services (TBD)
-  - See [[CurrentAPI]]
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
