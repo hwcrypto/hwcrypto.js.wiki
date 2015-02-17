@@ -6,9 +6,11 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 1 - [[JavaScript API|FutureAPI]]
 - as supposed to be used by application developers
-- Described with [WebIDL](http://www.w3.org/TR/WebIDL)
+- described with [WebIDL](http://www.w3.org/TR/WebIDL)
 - borrow from WebCryptoAPI to be "similar in spirit"
-- borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html) 
+- borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html)
+
+- for historical reading, but not for using: [idCard.js](https://github.com/open-eid/js-token-signing/blob/master/idCard.js)
 
 ## Deliverable 2 - Reference implementation
 - A library providing the polyfill for a bunch of [[existing methods|CurrentAPI]]:
@@ -19,7 +21,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
- 
+
+- for historical reading, but not for using: [sign.html](https://github.com/open-eid/js-token-signing/blob/master/sign.html)
 ## On-host components
 - Some "native" code needs to be present on the host platform for talking to the hardware, be it a browser plugin or local web service or something else. The implementation details are left to component developers but generic implementation suggestions are given and the adapter framework described. The purpose of the API is to provide for "portable code".
 
