@@ -18,9 +18,13 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - IE BHO
     - Safari plugin
     - Google Native Client (chrome-token-signing)
-  - localhost-services
+  - localhost services
     - like the [Finnish implementation](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf))
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
+  - APDU interfaces
+    - [WebCard](https://github.com/cardid/WebCard) ?
+  - Other 
+    - [SignWise plugin](https://www.signwise.me/p/about/plugin) ?
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
@@ -32,16 +36,3 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - Essentially all the relevant on-host components have a "NAT-traversal" nature, meaning that they enable to connect endpoints (web applications and pre-issued keys on a smart card) which browser vendors would not like to allow.
 
 - The de facto standard for extending browser capabilities has been [NPAPI](http://en.wikipedia.org/wiki/NPAPI) which is showing its age and is being actively abandoned by browser vendors (together with other relicts like Java applets).
-
-## Existing on-host components
-* Mozilla/Firefox
- - NPAPI
-* Microsoft/IE
- - BHO/TBD
-* Google/Chrome
- - NPAPI removal
- - NaCl
-* Apple/Safari
- - TBD
-* Mobile platforms
- - Big Unknown Area
