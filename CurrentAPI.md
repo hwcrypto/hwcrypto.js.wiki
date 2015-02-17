@@ -1,6 +1,9 @@
 # Current NPAPI plugins
+This page is not to be used as a reference documentation or for crating web applications, it is here for purely historical and informational purposes.
+
 - As implemented by: https://github.com/open-eid/browser-token-signing
 - Synchronous interface
+
 
 ### `plugin.getVersion()`
 Returns the version of the native plugin.
