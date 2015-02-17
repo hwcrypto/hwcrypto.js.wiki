@@ -1,6 +1,6 @@
 **NB!** This page is not to be used as a reference documentation or for crating web applications, it is here for purely historical and informational purposes.
 
-# Current NPAPI plugins
+# Current NPAPI-style plugins
 - As implemented by: https://github.com/open-eid/browser-token-signing
 - MIME type: `application/x-digidoc`
 - Synchronous interface
