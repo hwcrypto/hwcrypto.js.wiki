@@ -32,7 +32,7 @@ Signs the `hash` with the certificate with the specified `id`.
 
 # Chrome Native Client extension
 Native Client provides the same API but with success/failure callbacks appended to functions and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
-- assuming `plugin = IdCardPluginHandler('est')`
+- `plugin = IdCardPluginHandler('est');`
  - `plugin.getVersion(success, failure)`
  - `plugin.getCertificate(success, failure)`
  - `plugin.sign(id, hash, success, failure)`
