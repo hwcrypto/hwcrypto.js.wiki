@@ -1,4 +1,13 @@
 # Current NPAPI plugins
+## `plugin.getVersion()`
+Returns the version of the native plugin.
+
+- arguments
+ - none
+- returns
+ - String: version string of the plugin (informative only)
+
+
 
 ## `plugin.getCertificate()`
 
