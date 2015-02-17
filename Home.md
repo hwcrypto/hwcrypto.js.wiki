@@ -12,13 +12,15 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - for historical reading, but not for using: [idCard.js](https://github.com/open-eid/js-token-signing/blob/master/idCard.js)
 
 ## Deliverable 2 - Reference implementation
-- A library providing the polyfill for a bunch of [[existing methods|CurrentAPI]]:
-  - NPAPI
-  - IE BHO
-  - Google Native Client (chrome-token-signing)
+- A library providing the polyfill for a bunch of existing implementations:
+  - Browser plugins with  [[CurrentAPI]]
+    - NPAPI (browser-token-signing)
+    - IE BHO
+    - Safari plugin
+    - Google Native Client (chrome-token-signing)
   - localhost-services
-    - http://www.omatpysakit.fi/tester/ and more precisely http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf
-    - https://www.persoapp.de/?lang=en
+    - like the [Finnish implementation](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf))
+    - German [PersoApp](https://www.persoapp.de/?lang=en) ?
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
