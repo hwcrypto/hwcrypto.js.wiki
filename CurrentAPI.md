@@ -1,4 +1,4 @@
-**NB!** This page is not to be used as a reference documentation or for crating web applications, it is here for purely historical and concentrated informational purposes.
+**NB!** This page is not to be used as a reference documentation or for creating web applications, it is here for purely historical and concentrated informational purposes.
 
 # Current NPAPI-style plugins
 - As implemented by: https://github.com/open-eid/browser-token-signing
