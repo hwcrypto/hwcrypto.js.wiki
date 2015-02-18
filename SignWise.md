@@ -1,5 +1,5 @@
 # SignWise plugin
-- As implemented by: https://github.com/open-eid/browser-token-signing
+- As implemented by: https://www.signwise.me/p/about/plugin
 - MIME type: `application/x-signwiseplugin`
 - Synchronous interface
 - Calling website needs to embed the plugin invocation code into the website, with something like:
