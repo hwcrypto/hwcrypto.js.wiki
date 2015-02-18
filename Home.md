@@ -12,7 +12,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - for historical reading, but not for using: [idCard.js](https://github.com/open-eid/js-token-signing/blob/master/idCard.js)
 
 ## Deliverable 2 - Reference implementation
-- A library providing the polyfill for a bunch of existing implementations:
+- `[[tokensigning.js]]` providing the polyfill for a bunch of existing implementations:
   - Browser plugins with  [[CurrentAPI]]
     - NPAPI (browser-token-signing)
     - IE BHO
