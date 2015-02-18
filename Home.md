@@ -30,7 +30,25 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 3 - Sample applications
 - `debug.html` with deeper technical status report of [[tokensigning.js]]
-- `sign.html` which demonstrates the "give signature" operation with at least Estonian eID and Finnish eID on Windows, OSX, Linux and Android via NPAPI, Native Client, SCS (probably also: Latvian, Belgian, Spanish, Portuguese)
+- `sign.html` which demonstrates the "give signature" operation with at least
+  - Cards
+    - Estonian eID
+    - Finnish eID
+      -  probably also: Latvian, Belgian, Spanish, Portuguese
+  - Platforms
+    - Windows (7, 8)
+    - OSX (10.9, 10.10)
+    - Linux (Ubuntu latest/LTS, Fedora latest)
+    - Android (KitKat, Lollipop)
+  - Browsers
+    - Firefox
+    - Chrome
+    - IE
+    - Safari
+  - Technology bridges
+    - NPAPI ([[CurrentAPI]] and [[SignWise]])
+    - Chrome Native Client ([[CurrentAPI]] and [[SignWise]])
+    - SCS
 
 ## On-host components
 - Some "native" code needs to be present on the host platform for talking to the hardware, be it a browser plugin or local web service or something else. The implementation details are left to component developers but generic implementation suggestions are given and the adapter framework described. The purpose of the API is to provide for "portable code".
