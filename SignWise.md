@@ -46,5 +46,6 @@ Asks the PIN from the user and calculates a signature of a hash
 ## Chrome Native Client
 Similar to synchronous interface, except a callback with (error, result) arguments is appended to the signature:
 - `s = new SignWiseChromePlugin();`
+  - `s.getVersion(function(error, result))`
   - `s.getSigningCertificate(function(error, result))`
   - `s.sign(language, hash, hashtype, function(error, result))`
