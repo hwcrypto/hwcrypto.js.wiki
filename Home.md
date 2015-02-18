@@ -19,12 +19,12 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - Safari plugin
     - Google Native Client (chrome-token-signing)
   - localhost services
-    - [SCS](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
+    - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
+  - Other plugins
+    - [[SignWise]] (application/x-signwiseplugin)
   - APDU interfaces
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
-  - Other 
-    - [[SignWise]] (application/x-signwiseplugin)
 
 ## Deliverable 3 - Sample applications
 - `debug.html` with deeper technical status report of `[[tokensigning.js]]`
