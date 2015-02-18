@@ -33,9 +33,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## On-host components
 - Some "native" code needs to be present on the host platform for talking to the hardware, be it a browser plugin or local web service or something else. The implementation details are left to component developers but generic implementation suggestions are given and the adapter framework described. The purpose of the API is to provide for "portable code".
-
 - Essentially all the relevant on-host components have a "NAT-traversal" nature, meaning that they enable to connect endpoints (web applications and pre-issued keys on a smart card) which browser vendors would not like to allow.
-
 - The de facto standard for extending browser capabilities has been [NPAPI](http://en.wikipedia.org/wiki/NPAPI) which is showing its age and is being actively abandoned by browser vendors (together with other relicts like Java applets). 
 
 ## Background reading:
