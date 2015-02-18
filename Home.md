@@ -34,7 +34,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
   - Cards
     - Estonian eID
     - Finnish eID
-      -  probably also: Latvian, Belgian, Spanish, Portuguese
+      -  probably also: Latvian, Lithuanian, Belgian, Spanish, Portuguese
   - Platforms
     - Windows (7, 8)
     - OSX (10.9, 10.10)
