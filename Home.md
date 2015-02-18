@@ -27,7 +27,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - [[SignWise]] (application/x-signwiseplugin)
 
 ## Deliverable 3 - Sample applications
-- Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
+- `debug.html` with deeper technical status report of `[[tokensigning.js]]`
+- `sign.html` which demonstrates the "give signature" operation with at least Estonian eID and Finnish eID on Windows, OSX, Linux and Android via NPAPI, Native Client, SCS (probably also: Latvian, Belgian, Spanish, Portuguese)
 - for historical reading, but not for using: [sign.html](https://github.com/open-eid/js-token-signing/blob/master/sign.html)
 
 ## On-host components
@@ -35,4 +36,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 - Essentially all the relevant on-host components have a "NAT-traversal" nature, meaning that they enable to connect endpoints (web applications and pre-issued keys on a smart card) which browser vendors would not like to allow.
 
-- The de facto standard for extending browser capabilities has been [NPAPI](http://en.wikipedia.org/wiki/NPAPI) which is showing its age and is being actively abandoned by browser vendors (together with other relicts like Java applets).
+- The de facto standard for extending browser capabilities has been [NPAPI](http://en.wikipedia.org/wiki/NPAPI) which is showing its age and is being actively abandoned by browser vendors (together with other relicts like Java applets). 
+
+## Background reading:
+- http://www.firebreath.org/display/documentation/Browser+Plugins+in+a+post-NPAPI+world
+- http://www.chromium.org/developers/npapi-deprecation
