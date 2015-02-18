@@ -19,12 +19,12 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - Safari plugin
     - Google Native Client (chrome-token-signing)
   - localhost services
-    - like the [Finnish implementation](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf))
+    - [SCS](http://www.omatpysakit.fi/tester/) ([PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
   - APDU interfaces
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
   - Other 
-    - [SignWise plugin](https://www.signwise.me/p/about/plugin) (application/x-signwiseplugin)?
+    - [[SignWise]], for plugin and Chrome [link](https://www.signwise.me/p/about/plugin) (application/x-signwiseplugin)
 
 ## Deliverable 3 - Sample applications
 - Which demonstrates the "give signature" operation with at least Estonian eID (but probably also: Finnish, Latvian, Belgian, Spanish, Portuguese)
