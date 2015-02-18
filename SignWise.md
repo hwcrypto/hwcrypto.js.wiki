@@ -63,7 +63,8 @@ Asks the PIN from the user and calculates a signature of a hash with authenticat
   - `plugin.authenticate('en', '0A..0F'); window.alert(plugin.result);`
 
 ## Chrome Native Client
-Similar to synchronous interface, except a callback with (error, result) arguments is appended to the signature:
+Native Client provides the same API but with a callback with error and result arguments appended to function signatures and the functionality hidden behind a `SignWiseChromePlugin()` class:
+
 - `s = new SignWiseChromePlugin();`
   - `s.getVersion(function(error, result))`
   - `s.getSigningCertificate(function(error, result))`
