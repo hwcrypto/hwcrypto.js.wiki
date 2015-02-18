@@ -8,6 +8,7 @@
 - Supports only single card (does not work with multiple inserted cards)
 - Does not have privacy (certificate is sent to the service without user consent)
 - Supports pin pad
+- talks directly to supported cards via PC/SC
 
 
 ## NPAPI style (synchronous)
