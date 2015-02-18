@@ -12,7 +12,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - for historical reading, but not for using: [idCard.js](https://github.com/open-eid/js-token-signing/blob/master/idCard.js)
 
 ## Deliverable 2 - Reference implementation
-- `[[tokensigning.js]]` providing the polyfill for a bunch of existing implementations:
+- [[tokensigning.js]] providing the polyfill for a bunch of existing implementations:
   - Browser plugins with  [[CurrentAPI]]
     - NPAPI (browser-token-signing)
     - IE BHO
@@ -27,7 +27,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
 ## Deliverable 3 - Sample applications
-- `debug.html` with deeper technical status report of `[[tokensigning.js]]`
+- `debug.html` with deeper technical status report of [[tokensigning.js]]
 - `sign.html` which demonstrates the "give signature" operation with at least Estonian eID and Finnish eID on Windows, OSX, Linux and Android via NPAPI, Native Client, SCS (probably also: Latvian, Belgian, Spanish, Portuguese)
 - for historical reading, but not for using: [sign.html](https://github.com/open-eid/js-token-signing/blob/master/sign.html)
 
