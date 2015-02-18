@@ -38,6 +38,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - The de facto standard for extending browser capabilities has been [NPAPI](http://en.wikipedia.org/wiki/NPAPI) which is showing its age and is being actively abandoned by browser vendors (together with other relicts like Java applets). 
 
 ## Background reading:
+- http://polycrypt.net/
 - http://www.firebreath.org/display/documentation/Browser+Plugins+in+a+post-NPAPI+world
 - http://www.chromium.org/developers/npapi-deprecation
 - proposal for WebCrypto from Microsoft - https://www.w3.org/2012/webcrypto/wiki/images/d/dd/CertAndKey_Management_Requirements_for_WebCrypto_microsoft.pdf
