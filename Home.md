@@ -9,6 +9,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - described with [WebIDL](http://www.w3.org/TR/WebIDL)
 - borrow from WebCryptoAPI to be "similar in spirit"
 - borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html)
+- communicate to http://html5apps-project.eu/standards-coordination/
 
 ## Deliverable 2 - Reference implementation
 - [[tokensigning.js]] providing the polyfill for a bunch of existing implementations:
