@@ -39,7 +39,7 @@ Signs the `hash` with the certificate with the specified `id`.
 # Chrome Native Client extension
 - As implemented by: https://github.com/open-eid/chrome-token-signing
 
-Native Client provides the same API but with success/failure callbacks appended to functions and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
+Native Client provides the same API but with success/failure callbacks appended to function signatures and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
 - `plugin = IdCardPluginHandler('est');`
  - `plugin.getVersion(success, failure)`
  - `plugin.getCertificate(success, failure)`
