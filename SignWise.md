@@ -18,7 +18,7 @@ Assumes that the plugin reference is fetched by something like:
 ### `plugin.version`
 Contains the version string of the plugin (variable, not function)
 
-- sample
+- example
   - `window.alert(plugin.result);`
 
 ### `plugin.getSigningCertificate()`
@@ -28,7 +28,7 @@ Gets the signing certificate of the inserted smart card as Hex encoded string
   - none
 - returns
   - `true` or `false`
-- sample
+- example
   - `plugin.getSigningCertificate(); window.alert(plugin.result);`
 
 ### `plugin.sign()`
@@ -42,6 +42,25 @@ Asks the PIN from the user and calculates a signature of a hash
 - example
   - `plugin.sign('en', '0A..0F', 'sha1'); window.alert(plugin.result);`
 
+### `plugin.getAuthenticationCertificate()`
+Gets the signing certificate of the inserted smart card as Hex encoded string
+
+- arguments
+  - none
+- returns
+  - `true` or `false`
+- example
+  - `plugin.getAuthenticationCertificate(); window.alert(plugin.result);`
+
+### `plugin.authenticate()`
+Asks the PIN from the user and calculates a signature of a hash with authentication key
+- arguments
+  - language
+  - hash
+- returns
+  - `true` or `false`
+- example
+  - `plugin.authenticate('en', '0A..0F'); window.alert(plugin.result);`
 
 ## Chrome Native Client
 Similar to synchronous interface, except a callback with (error, result) arguments is appended to the signature:
@@ -49,3 +68,5 @@ Similar to synchronous interface, except a callback with (error, result) argumen
   - `s.getVersion(function(error, result))`
   - `s.getSigningCertificate(function(error, result))`
   - `s.sign(language, hash, hashtype, function(error, result))`
+  - `s.getAuthenticationCertificate(function(error, result))`
+  - `s.authenticate(language, hash, function(error, result))`
