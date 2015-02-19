@@ -40,8 +40,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - OSX (10.9, 10.10)
     - Linux (Ubuntu latest/LTS, Fedora latest)
     - Android (KitKat, Lollipop)
-   - IOS? 
-   - Windows Phone?
+    - IOS?
+    - Windows Phone?
   - Browsers
     - Firefox
     - Chrome
