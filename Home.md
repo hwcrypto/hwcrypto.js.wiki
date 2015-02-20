@@ -24,7 +24,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
   - Other plugins
-    - [[SignWise]] (application/x-signwiseplugin)
+    - [[SignWiseAPI]] (application/x-signwiseplugin)
   - APDU interfaces
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
@@ -46,8 +46,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - IE
     - Safari
   - Technology bridges
-    - NPAPI ([[CurrentAPI]] and [[SignWise]])
-    - Chrome Native Client ([[CurrentAPI]] and [[SignWise]])
+    - NPAPI ([[CurrentAPI]] and [[SignWiseAPI]])
+    - Chrome Native Client ([[CurrentAPI]] and [[SignWiseAPI]])
     - SCS
 
 ## On-host components
