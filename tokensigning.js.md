@@ -5,3 +5,4 @@
 - Backend information exposed: `getInfo()` ?
 - GUI/l10n issues: separate from `tokensigning.js` as a complimentary `.js`
 - iframe specification
+- API documentation
