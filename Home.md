@@ -14,7 +14,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 - communicate to http://html5apps-project.eu/standards-coordination/
 
 ## Deliverable 2 - Reference implementation
-- [[tokensigning.js]] providing the polyfill for a bunch of existing implementations:
+- [[hwcrypto.js]] providing the polyfill for a bunch of existing implementations:
   - Browser plugins with  [[CurrentAPI]]
     - NPAPI (browser-token-signing)
     - IE BHO
@@ -29,7 +29,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
 ## Deliverable 3 - Sample applications
-- `debug.html` with deeper technical status report of [[tokensigning.js]]
+- `debug.html` with deeper technical status report of [[hwcrypto.js]]
 - `sign.html` which demonstrates the "give signature" operation with at least
   - Cards
     - Estonian eID
