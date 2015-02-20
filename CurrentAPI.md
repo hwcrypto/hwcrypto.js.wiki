@@ -36,10 +36,10 @@ Signs the `hash` with the certificate with the specified `id`.
  - String: resulting signature, represented as a hex string
 
 
-# Chrome Native Client extension
+# Chrome Native Messaging extension
 - As implemented by: https://github.com/open-eid/chrome-token-signing
 
-Native Client provides the same API but with success/failure callbacks appended to function signatures and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
+Native Messaging provides the same API but with success/failure callbacks appended to function signatures and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
 - `plugin = IdCardPluginHandler('est');`
  - `plugin.getVersion(success, failure)`
  - `plugin.getCertificate(success, failure)`
