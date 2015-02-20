@@ -19,7 +19,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - NPAPI (browser-token-signing)
     - IE BHO
     - Safari plugin
-    - Google Native Client (chrome-token-signing)
+    - Google Native Messaging (chrome-token-signing)
   - localhost services
     - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
     - German [PersoApp](https://www.persoapp.de/?lang=en) ?
@@ -47,7 +47,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - Safari
   - Technology bridges
     - NPAPI ([[CurrentAPI]] and [[SignWiseAPI]])
-    - Chrome Native Client ([[CurrentAPI]] and [[SignWiseAPI]])
+    - Chrome Native Messaging ([[CurrentAPI]] and [[SignWiseAPI]])
     - SCS
 
 ## On-host components
