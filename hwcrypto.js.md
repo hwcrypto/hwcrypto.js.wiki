@@ -1,5 +1,9 @@
 # Requirements
-(See for inspiration: http://polycrypt.net/)
+- Non-functional:
+ - [semantic versioning](http://semver.org/)
+ - distributed as formatted&linted human readable
+ - distributed as minified JS
+ - MIT license
 - Automatic "best" backend selection:
  - chrome-extension (asynchronous)
  - npapi-plugin
