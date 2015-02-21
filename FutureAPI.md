@@ -4,6 +4,9 @@
 - http://www.w3.org/2009/dap/
 
 
+## Exceptions
+- http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
+
 ## Security and Privacy considerations
 - http://www.w3.org/TR/app-privacy-bp/
 - The user should have an option to permanently disable the functionality for a website (similar to geolocation)
