@@ -1,8 +1,13 @@
 # Requirements
 (See for inspiration: http://polycrypt.net/)
-
-- Backend priority: in-browser (extension, NPAPI) -> out-browser
+- Automatic "best" backend selection:
+ - chrome-extension (asynchronous)
+ - npapi-plugin
+ - SCS
+- Manual backend selection 
 - Backend information exposed: `getInfo()` ?
 - GUI/l10n issues: separate from `tokensigning.js` as a complimentary `.js`
 - iframe specification
-- API documentation
+
+# Dependencies
+- `Promise` support or a [polyfill](https://github.com/jakearchibald/es6-promise)
