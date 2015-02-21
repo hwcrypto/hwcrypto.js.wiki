@@ -16,3 +16,6 @@
 # Dependencies
 - `Promise` support or a [polyfill](https://github.com/jakearchibald/es6-promise)
  - See http://caniuse.com/#feat=promises
+ - Plain [polyfill](https://github.com/getify/native-promise-only)
+- WebCrypto recommended
+ - http://caniuse.com/#feat=cryptography
