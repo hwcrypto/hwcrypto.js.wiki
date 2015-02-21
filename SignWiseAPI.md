@@ -5,7 +5,7 @@
 - Calling website needs to embed the plugin invocation code into the website, with something like:
  - `<object id="signwiseplugin" type="application/x-signwiseplugin"/>`
 - Result of functions is available from `plugin.result`
-- Supports only single card (does not work with multiple inserted cards)
+- Does not work with multiple inserted cards - expects a single card
 - **Does not have user privacy (certificate is sent to the service without user consent)**
 - Supports pin pad
 - Talks directly to supported cards via PC/SC
