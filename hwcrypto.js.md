@@ -15,3 +15,4 @@
 
 # Dependencies
 - `Promise` support or a [polyfill](https://github.com/jakearchibald/es6-promise)
+ - See http://caniuse.com/#feat=promises
