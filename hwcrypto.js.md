@@ -21,7 +21,7 @@
  - http://caniuse.com/#feat=cryptography
 
 # v0.1.0
-- target: harmonized *Promisified* interface of the existing plugins generalizing on the current usage pattern: getCertificate + sign.
+- target: harmonized *Promisified* interface of the existing plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
 
 ```
 interface hwcrypto {
