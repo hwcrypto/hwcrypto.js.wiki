@@ -20,7 +20,7 @@
 - WebCrypto recommended
  - http://caniuse.com/#feat=cryptography
 
-# v0.1
+# v0.1.0
 ```
 interface hwcrypto {
    Promise<any> getVersion();
