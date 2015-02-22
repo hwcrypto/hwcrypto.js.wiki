@@ -19,3 +19,12 @@
  - Plain [polyfill](https://github.com/getify/native-promise-only)
 - WebCrypto recommended
  - http://caniuse.com/#feat=cryptography
+
+# v0.1
+```
+interface hwcrypto {
+   Promise<any> getVersion();
+   Promise<any> getCertificate();
+   Promise<any> sign(certificate, hash);
+};
+```
