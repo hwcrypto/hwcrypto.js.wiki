@@ -6,6 +6,7 @@
 - Synchronous interface.
 - Calling website needs to embed the plugin invocation code into the website, with something like:
  - `<object id="IdCardSigning" type="application/x-digidoc"/>`
+- `plugin.errorCode` is used to communicate last error
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 
 ### `plugin.getVersion()`
@@ -45,3 +46,20 @@ Native Messaging provides the same API but with success/failure callbacks append
  - `plugin.getVersion(success, failure)`
  - `plugin.getCertificate(success, failure)`
  - `plugin.sign(id, hash, success, failure)`
+
+
+## Error codes
+- 1: cancelled
+- 2: no certificate
+- 9: incorrect PIN
+- 12: reading card failed (?)
+- 14: technical error (?)
+- 15: missing software (?)
+- 16: invalid certificate id (? not found or ?)
+- 19: must be https
+- 100: software missing (?)
+
+Q:
+- 2 vs empty selection
+- 12 vs 14
+- 15 vs 100 ?
