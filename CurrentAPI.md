@@ -4,7 +4,7 @@
 - As implemented by: https://github.com/open-eid/browser-token-signing
 - MIME type: `application/x-digidoc`
 - Synchronous interface.
-- Calling website needs to embed the plugin invocation code into the website, with something like:
+- Calling website needs to embed/inject the plugin invocation code into the website, with something like:
  - `<object id="IdCardSigning" type="application/x-digidoc"/>`
 - `plugin.errorCode` is used to communicate last error
 - `plugin.pluginLanguage` is used to set the language code of the native UI (`et`, `en` etc)
