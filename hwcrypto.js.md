@@ -30,3 +30,6 @@ interface hwcrypto {
    Promise<any> sign(certificate, hash);
 };
 ```
+
+See also:
+- http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
