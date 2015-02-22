@@ -10,6 +10,7 @@
 
 ### `plugin.getVersion()`
 Returns the version of the native plugin.
+NB! Not all implementations have it, some have only `plugin.version`
 
 - arguments
  - none
