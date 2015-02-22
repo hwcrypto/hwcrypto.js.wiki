@@ -25,7 +25,7 @@ Native plugin displays a certificate selection window where the user can select 
 - arguments
  - none
 - returns
- - String: opaque identifier of the user-selected certificate (in real life: md5 of the certificate)
+ - Object: dictionary where important are the `id` opaque identifier of the user-selected certificate (in real life: md5 of the certificate) and `cert` as the hex-encoded certificate.
 
 
 ### `plugin.sign(id, hash)`
