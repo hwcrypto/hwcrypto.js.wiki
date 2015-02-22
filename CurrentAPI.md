@@ -7,6 +7,7 @@
 - Calling website needs to embed the plugin invocation code into the website, with something like:
  - `<object id="IdCardSigning" type="application/x-digidoc"/>`
 - `plugin.errorCode` is used to communicate last error
+- `plugin.pluginLanguage` is used to set the language code of the native UI (`et`, `en` etc)
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 
 ### `plugin.getVersion()`
