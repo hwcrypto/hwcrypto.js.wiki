@@ -56,11 +56,13 @@ Native Messaging provides the same API but with success/failure callbacks append
 ## Error codes
 - 1: cancelled
 - 2: no certificate
+- 5: reader-not-found / unknown error
 - 9: incorrect PIN
 - 12: reading card failed (?)
 - 14: technical error (?)
 - 15: missing software (?)
 - 16: invalid certificate id (? not found or ?)
+- 17: invalid hash
 - 19: must be https
 - 100: software missing (?)
 
