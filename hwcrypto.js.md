@@ -20,7 +20,7 @@
 - WebCrypto recommended
  - http://caniuse.com/#feat=cryptography
 
-# v0.1.0
+# v0.0.0
 - target: harmonized *Promisified* interface of the existing plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
 
 ```
@@ -30,6 +30,8 @@ interface hwcrypto {
    Promise<any> sign(certificate, hash);
 };
 ```
-
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
+
+# v0.0.1
+- add language
