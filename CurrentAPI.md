@@ -9,6 +9,10 @@
 - `plugin.errorCode` is used to communicate last error
 - `plugin.pluginLanguage` is used to set the language code of the native UI (`et`, `en` etc)
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
+- Errata:
+  - BHO doest not have `.getVersion()`, only `.version`
+  - Chrome ext returns `certificate.validFrom` as a date only
+
 
 ### `plugin.getVersion()`
 Returns the version of the native plugin.
