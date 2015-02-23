@@ -21,7 +21,7 @@
  - http://caniuse.com/#feat=cryptography
 
 # v0.0.0
-- target: harmonized *Promisified* interface of the existing plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
+- target: harmonized and minimal *"Promisified"* interface of the existing [[CurrentAPI]] plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
 
 ```
 interface hwcrypto {
@@ -34,4 +34,4 @@ See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 
 # v0.0.1
-- add `setLanguage("en")` functionality
+- add missing `setLanguage('en')` functionality
