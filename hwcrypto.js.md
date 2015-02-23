@@ -34,4 +34,4 @@ See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 
 # v0.0.1
-- add language
+- add `setLanguage("en")` functionality
