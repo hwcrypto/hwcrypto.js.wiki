@@ -62,6 +62,7 @@ Native Messaging provides the same API but with success/failure callbacks append
 
 
 ## Error codes
+(see also: [[hwcrypto.js#error-handling]])
 - 1: cancelled
 - 2: no certificate (if called with incorrect certificate ID. Means "invalid argument")
 - 4: PIN blocked (or "Crypto API error", BHO only)
