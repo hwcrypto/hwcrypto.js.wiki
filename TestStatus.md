@@ -2,10 +2,14 @@
 - 10.9.5
  - Safari `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/600.3.18 (KHTML, like Gecko) Version/7.1.3 Safari/537.85.12`
    - digidoc_plugin 3.8.0.1115 OK v0.0.2-3-gd2864c1
+   - signwise_plugin 1.10.0.1 OK v0.0.2-4-gffe7c4d
  - Chrome `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.115 Safari/537.36`
    - digidoc_plugin 3.8.0.1115 OK v0.0.2-3-gd2864c1
+   - signwise_plugin 1.10.0.1 OK v0.0.2-4-gffe7c4d
+   - signwise_ext 1.10.0.1 OK v0.0.2-4-gffe7c4d
  - Firefox `Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:36.0) Gecko/20100101 Firefox/36.0`
    - digidoc_plugin 3.8.0.1115 OK v0.0.2-3-gd2864c1
+   - signwise_plugin 1.10.0.1 OK v0.0.2-4-gffe7c4d
 
 # Windows
 - 7.1 x64
