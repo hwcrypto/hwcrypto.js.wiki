@@ -16,7 +16,8 @@
   - "PIN blocked" window is shown asynchronously on OSX (window gets hanging, can crash extension)
   - BHO `.sign()` returns empty string if `getCertificate()` is not called before, ignoring certificate parameter
   - Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
-  - Chrome ext returns `certificate.validFrom` as a date only
+  - ~~~Chrome ext returns `certificate.validFrom` as a date only~~~ (not relevant)
+  - Certificate selection returns `user_cancel` even if no certificates available
 
 
 ### `plugin.getVersion()`
