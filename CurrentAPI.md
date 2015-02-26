@@ -11,7 +11,8 @@
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 - Errata:
   - BHO doest not have `.getVersion()`, only `.version`
-  - BHO requires third 'language' argument for `.sign()`
+  - BHO requires third `language` argument for `.sign()`
+  - BHO has `.errorCode` as string, not integer
   - Chrome ext returns `certificate.validFrom` as a date only
 
 
