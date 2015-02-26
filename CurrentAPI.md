@@ -11,6 +11,7 @@
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 - Errata:
   - BHO doest not have `.getVersion()`, only `.version`
+  - BHO requires third 'language' argument for `.sign()`
   - Chrome ext returns `certificate.validFrom` as a date only
 
 
@@ -56,6 +57,7 @@ Native Messaging provides the same API but with success/failure callbacks append
 ## Error codes
 - 1: cancelled
 - 2: no certificate
+- 4: PIN blocked ("Crypto API error", BHO only)
 - 5: reader-not-found / unknown error
 - 9: incorrect PIN
 - 12: reading card failed (?)
