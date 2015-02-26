@@ -35,6 +35,7 @@ See also:
 
 ## Error handling
 (see also: [[CurrentAPI#error-codes]])
+
 In case of errors, the promises get rejected with:
 - `"user_cancel"` - user has explicitly cancelled the operation via GUI
 - `"no_certificates"` - no certificates available for the plugin
