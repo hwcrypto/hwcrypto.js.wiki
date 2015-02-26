@@ -66,7 +66,7 @@ Native Messaging provides the same API but with success/failure callbacks append
 - 1: cancelled
 - 2: no certificate (if called with incorrect certificate ID. Means "invalid argument")
 - 4: PIN blocked (or "Crypto API error", BHO only)
-- 5: reader-not-found / unknown error
+- 5: reader-not-found / unknown error (BHO: invalid hash length for sign)
 - 9: incorrect PIN
 - 12: reading card failed (?)
 - 14: technical error (?)
