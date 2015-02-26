@@ -16,3 +16,8 @@
   - Firefox `Mozilla/5.0 (Windows NT 6.1; WOW64; rv:35.0) Gecko/20100101 Firefox/35.0`
     - digidoc_plugin 3.8.1.1116 OK v0.0.2-3-gd2864c1
 # Linux
+- Debian 7 i386
+  - Icedove 31
+    - OK
+  - Chrome
+    - NOK
