@@ -72,3 +72,8 @@ Q:
 - 2 vs empty selection
 - 12 vs 14
 - 15 vs 100 ?
+
+
+
+## Implementation errors
+- "PIN blocked" window is shown asynchronously on OSX
