@@ -1,3 +1,6 @@
+- signwise_* has no error translation
+- chrome-token-signing messes up callbacks
+
 # OSX
 - 10.9.5
  - Safari `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/600.3.18 (KHTML, like Gecko) Version/7.1.3 Safari/537.85.12`
