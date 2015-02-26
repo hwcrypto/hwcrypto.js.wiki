@@ -6,6 +6,7 @@
    - digidoc_plugin 3.8.0.1115 OK v0.0.2-3-gd2864c1
  - Firefox `Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:36.0) Gecko/20100101 Firefox/36.0`
    - digidoc_plugin 3.8.0.1115 OK v0.0.2-3-gd2864c1
+
 # Windows
 - 7.1 x64
   - IE 11 `Mozilla/5.0 (Windows NT 6.1; WOW64; Trident/7.0; SLCC2; .NET CLR 2.0.50727; .NET CLR 3.5.30729; .NET CLR 3.0.30729; Media Center PC 6.0; .NET4.0C; .NET4.0E; rv:11.0) like Gecko`
