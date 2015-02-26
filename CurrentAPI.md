@@ -8,6 +8,8 @@
  - `<object id="IdCardSigning" type="application/x-digidoc"/>`
 - `plugin.errorCode` is used to communicate last error
 - `plugin.pluginLanguage` is used to set the language code of the native UI (`et`, `en` etc)
+  - only matters for non-Windows platforms
+  - argument for `.sign()` overrides `.pluginLanguage`
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 - Errata:
   - BHO doest not have `.getVersion()`, only `.version`
