@@ -33,7 +33,7 @@ interface hwcrypto {
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 
-Errors:
+In case of errors, the promises get rejected with:
 - "user_cancel" - user has explicitly cancelled the operation via GUI
 - "no_certificates" - no certificates available for the plugin
 - "invalid_argument" - developer has sent an invalid argument to the API
