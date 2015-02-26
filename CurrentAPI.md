@@ -13,6 +13,9 @@
   - BHO doest not have `.getVersion()`, only `.version`
   - BHO requires third `language` argument for `.sign()`
   - BHO has `.errorCode` as string, not integer
+  - "PIN blocked" window is shown asynchronously on OSX (window gets hanging, can crash extension)
+  - BHO `.sign()` returns empty string if `getCertificate()` is not called before, ignoring certificate parameter
+  - Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
   - Chrome ext returns `certificate.validFrom` as a date only
 
 
@@ -73,9 +76,3 @@ Q:
 - 2 vs empty selection
 - 12 vs 14
 - 15 vs 100 ?
-
-
-
-## Implementation errors
-- "PIN blocked" window is shown asynchronously on OSX
-- Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
