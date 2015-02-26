@@ -78,3 +78,4 @@ Q:
 
 ## Implementation errors
 - "PIN blocked" window is shown asynchronously on OSX
+- Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
