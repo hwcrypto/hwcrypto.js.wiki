@@ -33,5 +33,13 @@ interface hwcrypto {
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 
+Errors:
+- "user_cancel" - user has explicitly cancelled the operation via GUI
+- "no_certificates" - no certificates available for the plugin
+- "invalid_argument" - developer has sent an invalid argument to the API
+- "technical_error" - unexpected technical error in the plugin
+Optional:
+  - "pin_blocked" - the smart card is blocked
+
 # v0.0.1
 - add missing `setLanguage('en')` functionality
