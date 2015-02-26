@@ -18,7 +18,7 @@
 
 # Linux
 - Debian 7 i386
-  - Icedove 31
-    - OK
+  - Iceweasel 31
+    - digidoc_plugin OK v0.0.2-3-gd2864c1
   - Chrome
-    - NOK
+    - chrome-token-signing 0.21 NOK v0.0.2-3-gd2864c1
