@@ -30,6 +30,21 @@ interface hwcrypto {
    Promise<any> sign(certificate, hash);
 };
 ```
+
+### `getCertificate()`
+Returns a `Promise`, which:
+- resolves with a certificate in hex
+- rejects with one of the errors below
+
+### `sign(certificate, hash)`
+Parameters:
+- `certificate`: a certificate in hex acquired with `getCertificate()`
+- `hash`: a hash in hex, to be signed with the private key associated with the certificate
+
+Returns a `Promise`, which:
+- resolves with a signature in hex
+- rejects with one of the errors below
+
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 
