@@ -20,6 +20,7 @@
   - Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
   - ~~~Chrome ext returns `certificate.validFrom` as a date only~~~ (not relevant)
   - Certificate selection returns `user_cancel` even if no certificates available
+  - Windows and pinpad: pressing cancel on the reader displays "incorrect PIN", re-starts the countdown timer and pressing cancel on the countdown popup makes the browser hang for a few seconds until failing with technical error
 
 
 ### `plugin.getVersion()`
