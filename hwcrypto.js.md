@@ -42,6 +42,7 @@ In case of errors, the promises get rejected with:
 - `"invalid_argument"` - developer has sent an invalid argument to the API
 - `"technical_error"` - unexpected technical error in the plugin
 - `"no_implementation"` - no plugins or extensions found
+- `"not_allowed"` - execution not allowed (like not using https)
 
 Optional:
 - "pin_blocked" - the smart card is blocked
