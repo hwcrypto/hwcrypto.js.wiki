@@ -51,7 +51,7 @@ See also:
 ## Error handling
 (see also: [[CurrentAPI#error-codes]])
 
-In case of errors, the promises get rejected with:
+In case of errors, the promises get rejected with and `Error` and message:
 - `"user_cancel"` - user has explicitly cancelled the operation via GUI
 - `"no_certificates"` - no certificates available for the plugin
 - `"invalid_argument"` - developer has sent an invalid argument to the API
