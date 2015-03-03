@@ -3,7 +3,7 @@
  - [semantic versioning](http://semver.org/)
  - http://www.w3.org/2001/tag/doc/promises-guide
  - distributed as formatted&linted human readable
- - distributed as minified JS
+ - distributed as minified JS (plain and with IE fixes ;))
  - MIT license
 - Automatic "best" backend selection:
  - chrome-extension (asynchronous)
