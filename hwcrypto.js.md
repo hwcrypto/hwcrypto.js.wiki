@@ -53,15 +53,15 @@ See also:
 (see also: [[CurrentAPI#error-codes]])
 
 In case of errors, the promises get rejected with and `Error` and message:
-- `"user_cancel"` - user has explicitly cancelled the operation via GUI
-- `"no_certificates"` - no certificates available for the plugin
+- `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad
+- `"no_certificates"` - no certificates available for the plugin for listing
 - `"invalid_argument"` - developer has sent an invalid argument to the API
 - `"technical_error"` - unexpected technical error in the plugin
 - `"no_implementation"` - no plugins or extensions found
-- `"not_allowed"` - execution not allowed (like not using https)
+- `"not_allowed"` - execution not allowed by policy (like not using https)
 
 Optional:
-- "pin_blocked" - the smart card is blocked
+- `"pin_blocked"` - the smart card is blocked
 
 # v0.0.1
 - add missing `setLanguage('en')` functionality
