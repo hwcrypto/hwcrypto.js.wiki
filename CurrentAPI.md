@@ -4,24 +4,13 @@
 - As implemented by: https://github.com/open-eid/browser-token-signing
 - MIME type: `application/x-digidoc`
 - Synchronous interface.
+- Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
 - Calling website needs to embed/inject the plugin invocation code into the website, with something like:
  - `<object id="IdCardSigning" type="application/x-digidoc"/>`
 - `plugin.errorCode` is used to communicate last error
 - `plugin.pluginLanguage` is used to set the language code of the native UI (`et`, `en` etc)
   - only matters for non-Windows platforms
   - argument for `.sign()` overrides `.pluginLanguage`
-- Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
-- Errata:
-  - BHO doest not have `.getVersion()`, only `.version`
-  - BHO requires third `language` argument for `.sign()`
-  - BHO has `.errorCode` as string, not integer
-  - "PIN blocked" window is shown asynchronously on OSX (window gets hanging, can crash extension)
-  - BHO `.sign()` returns empty string if `getCertificate()` is not called before, ignoring certificate parameter
-  - Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
-  - ~~~Chrome ext returns `certificate.validFrom` as a date only~~~ (not relevant)
-  - Certificate selection returns `user_cancel` even if no certificates available
-  - Windows and pinpad: pressing cancel on the reader displays "incorrect PIN", re-starts the countdown timer and pressing cancel on the countdown popup makes the browser hang for a few seconds until failing with technical error
-
 
 ### `plugin.getVersion()`
 Returns the version of the native plugin.
@@ -81,3 +70,15 @@ Q:
 - 2 vs empty selection
 - 12 vs 14
 - 15 vs 100 ?
+
+
+## Errors and glitches
+- BHO doest not have `.getVersion()`, only `.version`
+- BHO *requires* third `language` argument for `.sign()`
+- BHO has `.errorCode` as string, not integer
+- "PIN blocked" window is shown asynchronously on OSX (window gets hanging, can crash extension)
+- BHO `.sign()` returns empty string if `getCertificate()` is not called before, ignoring certificate parameter
+- Windows: entering PIN with length 0 displays no error and "3 more tries remaining"
+- ~~~Chrome ext returns `certificate.validFrom` as a date only~~~ (not relevant)
+- Certificate selection returns `user_cancel` even if no certificates available
+- Windows and pinpad: pressing cancel on the reader displays "incorrect PIN", re-starts the countdown timer and pressing cancel on the countdown popup makes the browser hang for a few seconds until failing with technical error
