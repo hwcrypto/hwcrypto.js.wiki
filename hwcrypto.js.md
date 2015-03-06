@@ -60,8 +60,11 @@ In case of errors, the promises get rejected with and `Error` and message:
 - `"no_implementation"` - no plugins or extensions found
 - `"not_allowed"` - execution not allowed by policy (like not using https)
 
-Optional:
+Under review:
 - `"pin_blocked"` - the smart card is blocked
+
+See also:
+- https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 
 # v0.0.1
 - add missing `setLanguage('en')` functionality
