@@ -67,3 +67,6 @@ See also:
 
 # v0.0.1
 - add missing `setLanguage('en')` functionality
+
+# v0.1.0
+- add certificate selection filtering to `getCertificate()`
