@@ -26,7 +26,6 @@
 
 ```
 interface hwcrypto {
-   Promise<any> getVersion();
    Promise<any> getCertificate();
    Promise<any> sign(certificate, hash);
 };
