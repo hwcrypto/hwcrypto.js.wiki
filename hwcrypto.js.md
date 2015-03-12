@@ -47,6 +47,7 @@ Returns a `Promise`, which:
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
+- http://www.w3.org/TR/WebCryptoAPI/#sha-registration
 
 ## Error handling
 (see also: [[CurrentAPI#error-codes]])
