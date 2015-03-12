@@ -66,7 +66,6 @@ See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 
 # v0.0.1
-- add missing `setLanguage('en')` functionality
-
-# v0.1.0
-- add certificate selection filtering to `getCertificate()`
+- add hash parameters
+- add optional language parameter for GUI
+- add optional certificate filtering parameter
