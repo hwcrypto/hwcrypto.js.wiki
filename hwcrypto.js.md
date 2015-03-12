@@ -25,6 +25,7 @@
 - target: harmonized and minimal *"Promisified"* interface of the existing [[CurrentAPI]] plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
 
 ```
+[Exposed=(Window)]
 interface hwcrypto {
    Promise<any> getCertificate();
    Promise<any> sign(certificate, hash);
