@@ -1,17 +1,54 @@
 ```
 [Exposed=(Window)]
 interface hwcrypto {
-   Promise<any> getCertificate();
-   Promise<any> sign(certificate, hash);
+   Promise<any> getCertificate(filter, options);
+   Promise<any> sign(certificate, hash, options);
 };
 ```
 
-### `getCertificate()`
+## getCertificate
+`Promise window.hwcrypto.getCertificate(object options)`
+
+Asks the user to choose a certificate from the list of available smart card certificates. The supplied filter can be used to limit the list of certificates based on type, issuer etc.
+
 Returns a `Promise`, which:
-- resolves with a certificate in hex
+- resolves to an object with
+  - `hex` - the DER encoded certificate represented in hex
 - rejects with one of the errors below
 
-### `sign(certificate, hash)`
+| Parameters | | |
+| --- | --- | --- |
+| object | (optional) `options` | options for the certificate chooser |
+
+| `options` | | |
+| --- | --- | --- |
+| string | `lang` | ISO 639-1 language code of the UI |
+| object | `filter` | TBD - filter for the certificate selection |
+
+
+## sign
+`sign(object certificate, object hash, object options)`
+
+
+| Parameters | | |
+| --- | --- | --- |
+| object | `certificate` | the certificate which private key is to be used |
+| object | `hash` | the hash to be signed |
+| object | `options` | options for the signing process |
+
+| `hash` | | |
+| --- | --- | --- |
+| string | `type` | hash type |
+| Uint8Array | `value` | hash value |
+
+
+| `options` | | |
+| --- | --- | --- |
+| string | `lang` | ISO 639-1 language code of the UI |
+
+
+
+
 Parameters:
 - `certificate`: a certificate in hex acquired with `getCertificate()`
 - `hash`: a hash in hex, to be signed with the private key associated with the certificate
