@@ -39,7 +39,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 | `hash` | | |
 | --- | --- | --- |
-| enum of "SHA-1", "SHA-224", "SHA-256", "SHA-384" or "SHA-512" | `type` | hash type |
+| string | `type` | hash type, enum of "SHA-1", "SHA-224", "SHA-256", "SHA-384" or "SHA-512" |
 | Uint8Array | `value` | hash value |
 
 | `options` | | |
@@ -47,6 +47,12 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | string | `lang` | ISO 639-1 language code of the UI |
 
 Resolves to the signature value as `Uint8Array`.
+
+FIXME:
+| Signature | | |
+| --- | --- | --- |
+| string | `hex` | signature encoded as hex |
+| Uint8Array | `value` | signature value |
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
