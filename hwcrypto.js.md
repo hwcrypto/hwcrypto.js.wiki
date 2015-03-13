@@ -51,7 +51,8 @@ See also:
 - http://www.w3.org/TR/WebCryptoAPI/#sha-registration
 
 ## Error handling
-(see also: [[CurrentAPI#error-codes]])
+- http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
+- see also: [[CurrentAPI#error-codes]]
 
 In case of errors, the promises get rejected with and `Error` and message:
 - `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad
