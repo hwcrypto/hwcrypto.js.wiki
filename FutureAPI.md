@@ -39,7 +39,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 | `hash` | | |
 | --- | --- | --- |
-| string | `type` | hash type, see [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/#sha-registration)|
+| enum of "SHA-1", "SHA-224", "SHA-256", "SHA-384" or "SHA-512" | `type` | hash type |
 | Uint8Array | `value` | hash value |
 
 | `options` | | |
