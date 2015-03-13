@@ -1,11 +1,3 @@
-```
-[Exposed=(Window)]
-interface hwcrypto {
-   Promise<any> getCertificate(filter, options);
-   Promise<any> sign(certificate, hash, options);
-};
-```
-
 ## getCertificate
 `Promise window.hwcrypto.getCertificate(object options)`
 
@@ -80,4 +72,10 @@ See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 
 
+# Internal functions
 
+## debug
+`String window.hwcrypto.debug()`
+
+## use 
+`String window.hwcrypto.use(string backend)`
