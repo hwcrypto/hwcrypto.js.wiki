@@ -19,7 +19,7 @@ Asks the user to choose a certificate from the list of available smart card cert
 | object | (optional) `filter` | TBD - filter for the certificate selection |
 
 
-Returns a `Promise`, which resolves to a `Certificate` object.
+Returns a `Promise` which resolves to a `Certificate` object.
 
 ## Certificate
 Represents a X509 certificate and also works as an *opaque handle* to the chosen certificate
@@ -46,7 +46,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | --- | --- | --- |
 | string | `lang` | ISO 639-1 language code of the UI |
 
-Resolves to the signature value as `Uint8Array`.
+Returns a `Promise` which resolves to the signature value as `Uint8Array`.
 
 FIXME:
 
