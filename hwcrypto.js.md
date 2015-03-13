@@ -14,16 +14,16 @@
 
 # Dependencies
 - `Promise`
- - http://caniuse.com/#feat=promises
- - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
-   - [Polyfill1](https://github.com/getify/native-promise-only)
-   - [Polyfill2](https://github.com/jakearchibald/es6-promise)
+  - [Can I use](http://caniuse.com/#feat=promises)
+  - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+    - [Polyfill1](https://github.com/getify/native-promise-only)
+    - [Polyfill2](https://github.com/jakearchibald/es6-promise)
 - `Uint8Array`
- - http://caniuse.com/#feat=typedarrays
- - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array
+ - [Can I use](http://caniuse.com/#feat=typedarrays)
+ - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array)
 - WebCrypto recommended
- - http://caniuse.com/#feat=cryptography
- - https://developer.mozilla.org/en-US/docs/Web/API/Crypto
+ - [Can I use](http://caniuse.com/#feat=cryptography)
+ - [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Crypto)
 
 # v0.0.0
 - target: harmonized and minimal *"Promisified"* interface of the existing [[CurrentAPI]] plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
