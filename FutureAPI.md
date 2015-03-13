@@ -70,7 +70,7 @@ Resolves to a string with relevant information about the API implementation (hwc
 ## use 
 `boolean window.hwcrypto.use(string backend)`
 
-Forces the usage of a specific backend. The details and result of this function are implementation-specific.
+Forces the usage of a specific backend. The details and result of this function are implementation-specific. Calling with `null` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
 # Error handling
 - http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
