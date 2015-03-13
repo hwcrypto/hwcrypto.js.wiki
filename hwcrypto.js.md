@@ -11,15 +11,19 @@
  - SCS
 - Manual backend selection 
 - Backend information exposed: `getInfo()` ?
-- GUI/l10n issues: separate from `tokensigning.js` as a complimentary `.js`
-- iframe specification
 
 # Dependencies
-- `Promise` support or a [polyfill](https://github.com/jakearchibald/es6-promise)
- - See http://caniuse.com/#feat=promises
- - Plain [polyfill](https://github.com/getify/native-promise-only)
+- `Promise`
+ - http://caniuse.com/#feat=promises
+ - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+   - [Polyfill1](https://github.com/getify/native-promise-only)
+   - [Polyfill2](https://github.com/jakearchibald/es6-promise)
+- `Uint8Array`
+ - http://caniuse.com/#feat=typedarrays
+ - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array
 - WebCrypto recommended
  - http://caniuse.com/#feat=cryptography
+ - https://developer.mozilla.org/en-US/docs/Web/API/Crypto
 
 # v0.0.0
 - target: harmonized and minimal *"Promisified"* interface of the existing [[CurrentAPI]] plugins generalizing on the current getCertificate() + sign() usage pattern and attached to `window.hwcrypto`
