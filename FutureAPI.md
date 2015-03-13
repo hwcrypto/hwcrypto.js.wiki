@@ -17,18 +17,17 @@ Asks the user to choose a certificate from the list of available smart card cert
 
 | `options` | | |
 | --- | --- | --- |
-| string | `lang` | ISO 639-1 language code of the UI |
-| object | `filter` | TBD - filter for the certificate selection |
+| string | (optional) `lang` | ISO 639-1 language code of the UI |
+| object | (optional) `filter` | TBD - filter for the certificate selection |
 
 
-Returns a `Promise`, which resolves to Certificate object:
+Returns a `Promise`, which resolves to a `Certificate` object:
 | Certificate | | |
 | --- | --- | --- |
 | string | `hex` | DER encoded certificate as hex |
 
 ## sign
-`sign(object certificate, object hash, object options)`
-
+`Promise window.hwcrypto.sign(object certificate, object hash, object options)`
 
 | Parameters | | |
 | --- | --- | --- |
