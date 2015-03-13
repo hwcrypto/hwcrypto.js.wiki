@@ -74,11 +74,11 @@ See also:
 # Internal functions
 
 ## debug
-`String window.hwcrypto.debug()`
+`Promise window.hwcrypto.debug()`
 
 Returns relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
 
 ## use 
-`String window.hwcrypto.use(string backend)`
+`boolean window.hwcrypto.use(string backend)`
 
 Forces the usage of a specific backend. The details and result of this function are implementation-specific.
