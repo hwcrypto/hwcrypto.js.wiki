@@ -11,11 +11,6 @@ interface hwcrypto {
 
 Asks the user to choose a certificate from the list of available smart card certificates. The supplied filter can be used to limit the list of certificates based on type, issuer etc.
 
-Returns a `Promise`, which:
-- resolves to an object with
-  - `hex` - the DER encoded certificate represented in hex
-- rejects with one of the errors below
-
 | Parameters | | |
 | --- | --- | --- |
 | object | (optional) `options` | options for the certificate chooser |
@@ -25,6 +20,11 @@ Returns a `Promise`, which:
 | string | `lang` | ISO 639-1 language code of the UI |
 | object | `filter` | TBD - filter for the certificate selection |
 
+
+Returns a `Promise`, which resolves to Certificate object:
+| Certificate | | |
+| --- | --- | --- |
+| string | `hex` | DER encoded certificate as hex |
 
 ## sign
 `sign(object certificate, object hash, object options)`
