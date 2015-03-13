@@ -76,7 +76,7 @@ See also:
 ## debug
 `Promise window.hwcrypto.debug()`
 
-Returns relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
+Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
 
 ## use 
 `boolean window.hwcrypto.use(string backend)`
