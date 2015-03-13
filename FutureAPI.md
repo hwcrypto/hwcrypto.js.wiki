@@ -1,4 +1,8 @@
-* [getCertificate]()
+* **[Certificate](#certificate)**
+* **[getCertificate()](#getcertificate)**
+* **[sign()](#sign)**
+* *[debug()](#debug)*
+* *[use()](#use)*
 
 ## getCertificate
 `Promise window.hwcrypto.getCertificate(object options)`
@@ -15,9 +19,12 @@ Asks the user to choose a certificate from the list of available smart card cert
 | object | (optional) `filter` | TBD - filter for the certificate selection |
 
 
-Returns a `Promise`, which resolves to a `Certificate` object:
+Returns a `Promise`, which resolves to a `Certificate` object.
 
-| Certificate | | |
+## Certificate
+Represents a X509 certificate and also works as an *opaque handle* to the chosen certificate
+
+| properties | | |
 | --- | --- | --- |
 | string | `hex` | DER encoded certificate as hex |
 
@@ -39,16 +46,7 @@ Returns a `Promise`, which resolves to a `Certificate` object:
 | --- | --- | --- |
 | string | `lang` | ISO 639-1 language code of the UI |
 
-
-
-
-Parameters:
-- `certificate`: a certificate in hex acquired with `getCertificate()`
-- `hash`: a hash in hex, to be signed with the private key associated with the certificate
-
-Returns a `Promise`, which:
-- resolves with a signature in hex
-- rejects with one of the errors below
+Resolves to the signature value as `Uint8Array`.
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
