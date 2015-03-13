@@ -49,6 +49,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 Resolves to the signature value as `Uint8Array`.
 
 FIXME:
+
 | Signature | | |
 | --- | --- | --- |
 | string | `hex` | signature encoded as hex |
@@ -58,7 +59,20 @@ See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
 - http://www.w3.org/TR/WebCryptoAPI/#sha-registration
 
-## Error handling
+
+# Internal functions
+
+## debug
+`Promise window.hwcrypto.debug()`
+
+Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
+
+## use 
+`boolean window.hwcrypto.use(string backend)`
+
+Forces the usage of a specific backend. The details and result of this function are implementation-specific.
+
+# Error handling
 - http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
 - see also: [[CurrentAPI#error-codes]]
 
@@ -76,15 +90,3 @@ Under review:
 See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 
-
-# Internal functions
-
-## debug
-`Promise window.hwcrypto.debug()`
-
-Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
-
-## use 
-`boolean window.hwcrypto.use(string backend)`
-
-Forces the usage of a specific backend. The details and result of this function are implementation-specific.
