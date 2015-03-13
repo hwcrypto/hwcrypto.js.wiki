@@ -1,3 +1,5 @@
+* [getCertificate]()
+
 ## getCertificate
 `Promise window.hwcrypto.getCertificate(object options)`
 
@@ -30,9 +32,8 @@ Returns a `Promise`, which resolves to a `Certificate` object:
 
 | `hash` | | |
 | --- | --- | --- |
-| string | `type` | hash type |
+| string | `type` | hash type, see [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/#sha-registration)|
 | Uint8Array | `value` | hash value |
-
 
 | `options` | | |
 | --- | --- | --- |
