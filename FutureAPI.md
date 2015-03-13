@@ -22,6 +22,7 @@ Asks the user to choose a certificate from the list of available smart card cert
 
 
 Returns a `Promise`, which resolves to a `Certificate` object:
+
 | Certificate | | |
 | --- | --- | --- |
 | string | `hex` | DER encoded certificate as hex |
