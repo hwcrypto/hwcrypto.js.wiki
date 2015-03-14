@@ -44,7 +44,8 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 | `options` | | |
 | --- | --- | --- |
-| string | `lang` | ISO 639-1 language code of the UI |
+| string | (optional) `lang` | ISO 639-1 language code of the UI |
+| string | (optional) `info` | Informational message (document name, transaction sum etc) |
 
 Returns a `Promise` which resolves to the signature value as `Uint8Array`.
 
@@ -52,8 +53,8 @@ FIXME:
 
 | Signature | | |
 | --- | --- | --- |
-| string | `hex` | signature encoded as hex |
 | Uint8Array | `value` | signature value |
+| string | `hex` | signature encoded as hex |
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
