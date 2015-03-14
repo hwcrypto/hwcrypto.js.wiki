@@ -33,7 +33,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | properties | | |
 | --- | --- | --- |
 | Uint8Array | `encoded` | DER encoded certificate |
-| string | (optional) `hex` | **Deprecated** DER encoded certificate as hex |
+| string | (optional) `hex` | ~~certificate encoded as hex~~ (**deprecated**) |
 
 
 ## sign
@@ -42,8 +42,8 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | Parameters | | |
 | --- | --- | --- |
 | object | `certificate` | the certificate which private key is to be used |
-| object | `hash` | the hash to be signed |
-| object | (optional) `options` | options for the signing process |
+| object | `hash` | the **`hash`** to be signed |
+| object | (optional) `options` | **`options`** for the signing process |
 
 | `hash` | | |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Encapsulates a signature.
 | properties | | |
 | --- | --- | --- |
 | Uint8Array | `value` | signature as bytes |
-| string | (optional) `hex` | **Deprecated** signature encoded as hex |
+| string | (optional) `hex` | ~~signature encoded as hex~~ (**deprecated**)|
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
