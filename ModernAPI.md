@@ -71,6 +71,7 @@ See also:
 
 
 # Internal functions
+These functions are described only for developer convenience but the presence and stability of these functions is not guaranteed.
 
 ## debug
 `Promise window.hwcrypto.debug()`
