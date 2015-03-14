@@ -6,7 +6,7 @@ Contact point: Martin Paljak martin.paljak@ria.ee
 Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PKI smart card access in modern user agents (in addition to TSL Client Certificate Authentication) for daily operations which are not in scope for WebCryptoAPI: ([signing](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_data_using_a_smart_card), [authentication](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_an_authentication_challenge) etc). This means a modern, asynchronous ([Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)) API with sufficiently generic yet applicable approach. Relates to [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/) and [WebCrypto.Next](http://www.w3.org/2012/webcrypto/webcrypto-next-workshop/) but is meant for use with existing credentials and existing browsers and due to the nature of centrally issued credentials, ignoring [SOP (Same Origin Policy)](https://www.w3.org/Security/wiki/Same_Origin_Policy). Only use of pre-issued credentials, no provisioning like with [&lt;keygen&gt;](http://www.w3.org/TR/html-markup/keygen.html). The abstraction level exposed to application developer is WebCrytoAPI layer, not [APDU](http://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit) layer.
 
 
-## Deliverable 1 - [[JavaScript API|FutureAPI]]
+## Deliverable 1 - [[JavaScript API|ModernAPI]]
 - as supposed to be used by application developers
 - described with [WebIDL](http://www.w3.org/TR/WebIDL)
 - borrow from WebCryptoAPI to be "similar in spirit"
@@ -15,7 +15,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 2 - Reference implementation
 - [[hwcrypto.js]] providing the polyfill for a bunch of existing implementations:
-  - Browser plugins with  [[CurrentAPI]]
+  - Browser plugins with  [[LegacyAPI]]
     - NPAPI (browser-token-signing)
     - IE BHO
     - Google Native Messaging (chrome-token-signing)
@@ -45,8 +45,8 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - IE
     - Safari
   - Technology bridges
-    - NPAPI ([[CurrentAPI]] and [[SignWiseAPI]])
-    - Chrome Native Messaging ([[CurrentAPI]] and [[SignWiseAPI]])
+    - NPAPI ([[LegacyAPI]] and possibly [[SignWiseAPI]])
+    - Chrome Native Messaging ([[LegacyAPI]] and possibly [[SignWiseAPI]])
     - SCS
 
 ## On-host components
