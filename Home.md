@@ -28,7 +28,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
 ## Deliverable 3 - Sample applications
-- `[sign.html](https://open-eid.github.io/js-token-signing/sign.html)` ([source](https://github.com/open-eid/js-token-signing/blob/gh-pages/sign.html)) which demonstrates the "give signature" operation with at least
+- [`sign.html`](https://open-eid.github.io/js-token-signing/sign.html) ([source](https://github.com/open-eid/js-token-signing/blob/gh-pages/sign.html)) which demonstrates the "give signature" operation with at least
   - Cards
     - Estonian eID
     - Finnish eID
