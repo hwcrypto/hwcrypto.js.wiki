@@ -1,8 +1,14 @@
+#### Types:
 * **[Certificate](#certificate)**
+* **[Signature](#signature)**
+
+#### Methods:
 * **[getCertificate()](#getcertificate)**
 * **[sign()](#sign)**
 * *[debug()](#debug)*
 * *[use()](#use)*
+
+----
 
 ## getCertificate
 `Promise window.hwcrypto.getCertificate(object options)`
@@ -15,7 +21,7 @@ Asks the user to choose a certificate from the list of available smart card cert
 
 | `options` | | |
 | --- | --- | --- |
-| string | (optional) `lang` | ISO 639-1 language code of the UI |
+| string | (optional) `lang` | UI language hint (ISO 639-1 code) |
 | object | (optional) `filter` | TBD - filter for the certificate selection |
 
 
@@ -26,7 +32,9 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 | properties | | |
 | --- | --- | --- |
-| string | `hex` | DER encoded certificate as hex |
+| Uint8Array | `encoded` | DER encoded certificate |
+| string | (optional) `hex` | **Deprecated** DER encoded certificate as hex |
+
 
 ## sign
 `Promise window.hwcrypto.sign(object certificate, object hash, object options)`
@@ -35,7 +43,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | --- | --- | --- |
 | object | `certificate` | the certificate which private key is to be used |
 | object | `hash` | the hash to be signed |
-| object | `options` | options for the signing process |
+| object | (optional) `options` | options for the signing process |
 
 | `hash` | | |
 | --- | --- | --- |
@@ -44,10 +52,10 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 | `options` | | |
 | --- | --- | --- |
-| string | (optional) `lang` | ISO 639-1 language code of the UI |
+| string | (optional) `lang` | UI language hint (ISO 639-1 code) |
 | string | (optional) `info` | Informational message (document name, transaction sum etc) |
 
-Returns a `Promise` which resolves to a Signature. E
+Returns a `Promise` which resolves to a Signature.
 
 ## Signature
 Encapsulates a signature.
@@ -55,7 +63,7 @@ Encapsulates a signature.
 | properties | | |
 | --- | --- | --- |
 | Uint8Array | `value` | signature as bytes |
-| string | `hex` | signature encoded as hex |
+| string | (optional) `hex` | **Deprecated** signature encoded as hex |
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
@@ -92,3 +100,5 @@ Under review:
 See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 
+
+# Usage
