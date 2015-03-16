@@ -21,7 +21,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - Google Native Messaging (chrome-token-signing)
   - localhost services
     - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
-    - German [PersoApp](https://www.persoapp.de/?lang=en) ?
+    - German [TR-03124](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03124/index_htm.html) ?
   - Other plugins
     - [[SignWiseAPI]] (application/x-signwiseplugin and Chrome extension)
   - APDU interfaces
