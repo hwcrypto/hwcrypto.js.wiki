@@ -86,7 +86,7 @@ Forces the usage of a specific backend. The details and result of this function 
 
 # Error handling
 - http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
-- see also: [[CurrentAPI#error-codes]]
+- see also: [[LegacyAPI#error-codes]]
 
 In case of errors, the promises get rejected with and `Error` and message:
 - `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad
