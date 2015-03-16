@@ -56,7 +56,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | string | (optional) `lang` | UI language hint (ISO 639-1 code) |
 | string | (optional) `info` | Informational message (document name, transaction sum etc) |
 
-Returns a `Promise` which resolves to a Signature. Expected failures: `no_implementation`, `invalid_argument`, `user_cancel`, `technical_error`, `pin_blocked`.
+Returns a `Promise` which resolves to a `Signature` object. Expected failures: `no_implementation`, `invalid_argument`, `user_cancel`, `technical_error`, `pin_blocked`.
 
 ## Signature
 Encapsulates a signature.
