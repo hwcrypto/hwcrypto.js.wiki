@@ -75,14 +75,14 @@ See also:
 These functions are described only for developer convenience but the presence and stability of these functions is not guaranteed.
 
 ## debug
-`Promise window.hwcrypto.debug()`
+`Promise<String> window.hwcrypto.debug()`
 
 Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
 
 ## use 
 `boolean window.hwcrypto.use(string backend)`
 
-Forces the usage of a specific backend. The details and result of this function are implementation-specific. Calling with `null` does the default, which is autodetection. This MUST be called before using any of the public methods.
+Tries to use specific backend. The details and result of this function are implementation-specific. Calling with `null` or `"auto"` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
 # Error handling
 - http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
