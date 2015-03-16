@@ -104,3 +104,22 @@ See also:
 
 
 # Usage
+- if you expect your users to have browsers without Promise support (IE < 11), include a polyfill
+  - For example https://github.com/getify/native-promise-only
+- include hwcrypto.js in your website
+```html
+<script src="hwcrypto.js"></script>
+```
+- fetch the certificate and sign with it
+```javascript
+// NB! This sample uses the deprecated `hex` property!
+window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
+   // Do something with the certificate, like prepare the hash to be signed
+   var hash = calculateSHA256SignatureHashAsHexForCertificate(certificate.hex);
+   // Now sign the hash
+   window.hwcrypto.sign(certificate, {type: 'SHA-256', hex: hash}, {lang: 'en'}).then(function(signature) {
+      // Do something with the signature
+      storeSignature(signature.hex);
+   });
+});
+```
