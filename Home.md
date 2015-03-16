@@ -15,16 +15,16 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 
 ## Deliverable 2 - Reference implementation
 - [[hwcrypto.js]] providing the polyfill for a bunch of existing implementations:
-  - Browser plugins with  [[LegacyAPI]]
+  - Browser plugins with [[LegacyAPI]]
     - NPAPI (browser-token-signing)
     - IE BHO
     - Google Native Messaging (chrome-token-signing)
   - localhost services
     - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
     - German [TR-03124](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03124/index_htm.html) ?
-  - Other plugins
+  - Other plugins (POC)
     - [[SignWiseAPI]] (application/x-signwiseplugin and Chrome extension)
-  - APDU interfaces
+  - APDU interfaces (POC)
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
 ## Deliverable 3 - Sample applications
