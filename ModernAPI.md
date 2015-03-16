@@ -25,7 +25,7 @@ Asks the user to choose a certificate from the list of available smart card cert
 | object | (optional) `filter` | TBD - filter for the certificate selection |
 
 
-Returns a `Promise` which resolves to a `Certificate` object. Expected failures: `no_implementation`, `no_certificates`, `user_cancel`, `technical_error`
+Returns a `Promise` which resolves to a `Certificate` object. Expected failures: `no_implementation`, `no_certificates`, `user_cancel`, `technical_error`.
 
 ## Certificate
 Represents a X509 certificate and also works as an *opaque handle* to the chosen certificate.
@@ -56,7 +56,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | string | (optional) `lang` | UI language hint (ISO 639-1 code) |
 | string | (optional) `info` | Informational message (document name, transaction sum etc) |
 
-Returns a `Promise` which resolves to a Signature.
+Returns a `Promise` which resolves to a Signature. Expected failures: `no_implementation`, `invalid_argument`, `user_cancel`, `technical_error`, `pin_blocked`.
 
 ## Signature
 Encapsulates a signature.
@@ -85,10 +85,7 @@ Resolves to a string with relevant information about the API implementation (hwc
 Tries to use specific backend. The details and result of this function are implementation-specific. Calling with `null` or `"auto"` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
 # Error handling
-- http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
-- see also: [[LegacyAPI#error-codes]]
-
-In case of errors, the promises get rejected with and `Error` and message:
+In case of errors, the promise get rejected with an `Error` and a fixed message:
 - `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad
 - `"no_certificates"` - no certificates available for the plugin for listing
 - `"invalid_argument"` - developer has sent an invalid argument to the API
@@ -101,6 +98,8 @@ Under review:
 
 See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
+- http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
+- see also: [[LegacyAPI#error-codes]]
 
 
 # Usage
