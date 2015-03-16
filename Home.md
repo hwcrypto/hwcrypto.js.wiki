@@ -27,12 +27,14 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
   - APDU interfaces (POC)
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
-## Deliverable 3 - Sample applications
-- [`sign.html`](https://open-eid.github.io/js-token-signing/sign.html) ([source](https://github.com/open-eid/js-token-signing/blob/gh-pages/sign.html)) which demonstrates the "give signature" operation with at least
+The purpose is to demonstrate the feasibility of a single unified API via different "browser-penetration" components.
+
+## Deliverable 3 - Sample application
+- [`sign.html`](https://open-eid.github.io/js-token-signing/sign.html) ([source](https://github.com/open-eid/js-token-signing/blob/gh-pages/sign.html)) which demonstrates successful "give signature" operation with at least
   - Cards
     - Estonian eID
     - Finnish eID
-      -  probably also: Latvian, Lithuanian, Belgian, Spanish, Portuguese
+      - probably also: Latvian, Lithuanian, Belgian, Spanish, Portuguese
   - Platforms
     - Windows (7, 8)
     - OSX (10.9, 10.10)
