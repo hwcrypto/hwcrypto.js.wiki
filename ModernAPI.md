@@ -49,6 +49,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | --- | --- | --- |
 | string | `type` | hash type, enum of "SHA-1", "SHA-224", "SHA-256", "SHA-384" or "SHA-512" |
 | Uint8Array | `value` | hash value |
+| string | `hex` | ~~hash value as hex~~ (**deprecated**)|
 
 | `options` | | |
 | --- | --- | --- |
