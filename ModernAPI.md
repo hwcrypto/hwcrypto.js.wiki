@@ -39,9 +39,11 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 ## sign
 `Promise window.hwcrypto.sign(object certificate, object hash, object options)`
 
+Signs the plain input hash (no hash OID in the hash value) with the private key associated with the certificate (which MUST be acquired with a call to `getCertificate()`)
+
 | Parameters | | |
 | --- | --- | --- |
-| object | `certificate` | the certificate which private key is to be used |
+| object | `certificate` | the `Certificate` object which private key to use |
 | object | `hash` | the **`hash`** to be signed |
 | object | (optional) `options` | **`options`** for the signing process |
 
