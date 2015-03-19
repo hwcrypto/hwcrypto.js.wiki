@@ -24,8 +24,11 @@ Asks the user to choose a certificate from the list of available smart card cert
 | string | (optional) `lang` | UI language hint (ISO 639-1 code) |
 | object | (optional) `filter` | TBD - filter for the certificate selection |
 
+UI language (like "en" or "et") support in implementations can vary, e.g. the actual UI language might be platform or browser default.
 
 Returns a `Promise` which resolves to a `Certificate` object. Expected failures: `no_implementation`, `no_certificates`, `user_cancel`, `technical_error`.
+
+
 
 ## Certificate
 Represents a X509 certificate and also works as an *opaque handle* to the chosen certificate.
