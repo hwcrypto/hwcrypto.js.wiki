@@ -90,21 +90,23 @@ Resolves to a string with relevant information about the API implementation (hwc
 Tries to use specific backend. The details and result of this function are implementation-specific. Calling with `null` or `"auto"` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
 # Error handling
-In case of errors, the promise get rejected with an `Error` and a fixed message:
-- `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad
-- `"no_certificates"` - no certificates available for the plugin for listing
-- `"invalid_argument"` - developer has sent an invalid argument to the API
-- `"technical_error"` - unexpected technical error in the plugin
-- `"no_implementation"` - no plugins or extensions found
-- `"not_allowed"` - execution not allowed by policy (like not using https)
+In case of errors, the `Promise` gets rejected with an [`Error`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) and a fixed `message`:
 
-Under review:
+- `"user_cancel"` - user has explicitly cancelled the operation via GUI or via pinpad.
+- `"no_certificates"` - no certificates available for the plugin for listing.
+- `"invalid_argument"` - developer has sent an invalid argument to the API. 
+- `"technical_error"` - unexpected technical error in the plugin
+- `"no_implementation"` - no plugins or extensions or necessary platform support found
+- `"not_allowed"` - execution not allowed by policy (like not using https)
 - `"pin_blocked"` - the smart card is blocked
+
+
+When encountering `user_cancel`, `no_certificates`, `technical_error` and under some circumstances even `pin_blocked`, the application can consider re-trying the operation after instructing the user. When encountering `invalid_argument`, `not_allowed` and `no_implementation` it usually doesn't make sense to try to recover and the ongoing operation should be cancelled on the application side.
 
 See also:
 - https://code.google.com/p/chromium/issues/detail?id=362214#c7 (NotSupportedError for not_allowed)
 - http://www.w3.org/TR/WebCryptoAPI/#SubtleCrypto-Exceptions
-- see also: [[LegacyAPI#error-codes]]
+- [[LegacyAPI#error-codes]]
 
 
 # Usage
@@ -130,3 +132,8 @@ window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
    });
 });
 ```
+
+## Important facts
+- the certification selection is bound the the lifecycle of the `window` object: re-loading the page invalidates the selection and calling `sign()` is not possible.
+- because of the above, all operations should be done on the same page, storing `Certificate` objects in some kind of session variables is not possible.
+
