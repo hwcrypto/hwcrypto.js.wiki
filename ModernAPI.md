@@ -36,7 +36,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 | properties | | |
 | --- | --- | --- |
 | Uint8Array | `encoded` | DER encoded certificate |
-| string | (optional) `hex` | ~~certificate encoded as hex~~ (**deprecated**) |
+| string | (optional) `hex` | certificate encoded as hex (**legacy**) |
 
 
 ## sign
@@ -54,7 +54,7 @@ Signs the plain input hash (no hash OID in the hash value) with the private key 
 | --- | --- | --- |
 | string | `type` | hash type, enum of "SHA-1", "SHA-224", "SHA-256", "SHA-384" or "SHA-512" |
 | Uint8Array | `value` | hash value |
-| string | `hex` | ~~hash value as hex~~ (**deprecated**)|
+| string | `hex` | hash value as hex (**legacy**)|
 
 | `options` | | |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Encapsulates a signature.
 | properties | | |
 | --- | --- | --- |
 | Uint8Array | `value` | signature as bytes |
-| string | (optional) `hex` | ~~signature encoded as hex~~ (**deprecated**)|
+| string | (optional) `hex` | signature encoded as hex (**legacy**)|
 
 See also:
 - http://www.w3.org/TR/WebCryptoAPI/#dfn-SubtleCrypto-method-sign
@@ -118,7 +118,7 @@ See also:
 ```
 - fetch the certificate and sign with it
 ```javascript
-// NB! This sample uses the deprecated `hex` property!
+// NB! This sample uses the legacy `hex` property!
 window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
    // Do something with the certificate, like prepare the hash to be signed
    var hash = calculateSHA256SignatureHashAsHexForCertificate(certificate.hex);
