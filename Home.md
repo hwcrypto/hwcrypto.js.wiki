@@ -30,7 +30,7 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
 The purpose is to demonstrate the feasibility of a single unified API via different "browser-penetration" components.
 
 ## Deliverable 3 - Sample application
-- [`sign.html`](https://open-eid.github.io/js-token-signing/sign.html) ([source](https://github.com/open-eid/js-token-signing/blob/gh-pages/sign.html)) which demonstrates successful "give signature" operation with at least
+- [`sign.html`](https://open-eid.github.io/hwcrypto.js/sign.html) ([source](https://github.com/open-eid/hwcrypto.js/blob/gh-pages/sign.html)) which demonstrates successful "give signature" operation with at least
   - Cards
     - Estonian eID
     - Finnish eID

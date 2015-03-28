@@ -15,7 +15,7 @@
 - Requirements:
   - nodejs
   - npm (`npm install -g npm`)
-- Check out the source: `git clone https://github.com/open-eid/js-token-signing`
+- Check out the source: `git clone https://github.com/open-eid/hwcrypto.js`
 - Install dependencies: `npm install` plus `bower install`
 - Test and build: `grunt`
 - When releasing a new version:
