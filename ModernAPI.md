@@ -136,4 +136,4 @@ window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
 ## Important facts
 - the certification selection is bound the the lifecycle of the `window` object: re-loading the page invalidates the selection and calling `sign()` is not possible.
 - because of the above, all operations should be done on the same page, storing `Certificate` objects in some kind of session variables is not possible.
-
+- (TODO: explanation) Internet explorer is known to not work if `<meta http-equiv="X-UA-Compatible" content="IE=10; IE=9; IE=8;" />` is present in the document
