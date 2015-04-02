@@ -62,4 +62,5 @@ The purpose is to demonstrate the feasibility of a single unified API via differ
 - proposal for WebCrypto from Microsoft - https://www.w3.org/2012/webcrypto/wiki/images/d/dd/CertAndKey_Management_Requirements_for_WebCrypto_microsoft.pdf
 - another sensible proposal for signatures on the web - http://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/Using_the_W3C_WebCrypto_API_for_Document_Signing.html
 - OASIS DSS - http://docs.oasis-open.org/dss-x/localsig/v1.0/csprd02/localsig-v1.0-csprd02.html
+  - 1.7.3.1 Introduction of a User Agent unfortunately states that: This profile does not specify how the User Agent obtains the digital signature value: it is left to the implementers.
 - What it is all about - connecting to native in a better way than NPAPI: https://cyberphone.github.io/openkeystore/resources/docs/web2native-bridge.pdf
