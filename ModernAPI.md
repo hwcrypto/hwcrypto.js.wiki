@@ -8,6 +8,8 @@
 * *[debug()](#debug)*
 * *[use()](#use)*
 
+#### Usage
+* [Example](#usage)
 ----
 
 ## getCertificate
@@ -85,7 +87,7 @@ These functions are described only for developer convenience but the presence an
 Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
 
 ## use 
-`boolean window.hwcrypto.use(string backend)`
+`Promise<Boolean> window.hwcrypto.use(string backend)`
 
 Tries to use specific backend. The details and result of this function are implementation-specific. Calling with `null` or `"auto"` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
