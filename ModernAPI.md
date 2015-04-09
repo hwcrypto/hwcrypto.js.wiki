@@ -8,7 +8,7 @@
 * *[debug()](#debug)*
 * *[use()](#use)*
 
-#### Usage
+#### How to use
 * [Example](#usage)
 
 ----
