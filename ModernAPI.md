@@ -10,6 +10,7 @@
 
 #### Usage
 * [Example](#usage)
+
 ----
 
 ## getCertificate
