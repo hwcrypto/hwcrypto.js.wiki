@@ -24,6 +24,9 @@ Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PK
     - German [TR-03124](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03124/index_htm.html) ?
   - Other plugins (POC)
     - [[SignWiseAPI]] (application/x-signwiseplugin and Chrome extension)
+    - Morpho plugin https://chrome.google.com/webstore/detail/morpho-smartcard-access/eanapcfllikglcmjjboogimjjodcakgp
+    - Gemalto Sconnect https://chrome.google.com/webstore/detail/sconnect/mjhbkkaddmmnkghdnnmkjcgpphnopnfk
+    - Firebreath 2 http://www.firebreath.org/display/documentation/FireBreath+2.0%3A+Browser+Plugins+in+a+post-NPAPI+world
   - APDU interfaces (POC)
     - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
 
