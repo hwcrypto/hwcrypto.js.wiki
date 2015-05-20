@@ -2,6 +2,9 @@
 - http://www.w3.org/2014/07/permissions/
 - http://www.w3.org/2009/dap/
 - See [WebIDL](http://www.w3.org/TR/WebIDL/)
+- Morpho plugin https://chrome.google.com/webstore/detail/morpho-smartcard-access/eanapcfllikglcmjjboogimjjodcakgp
+- Gemalto Sconnect https://chrome.google.com/webstore/detail/sconnect/mjhbkkaddmmnkghdnnmkjcgpphnopnfk
+- Firebreath 2 http://www.firebreath.org/display/documentation/FireBreath+2.0%3A+Browser+Plugins+in+a+post-NPAPI+world
 
 
 ## Security and Privacy considerations
