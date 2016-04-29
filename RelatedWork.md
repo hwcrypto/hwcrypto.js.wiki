@@ -13,3 +13,4 @@
 - The user should have an option to permanently disable the functionality for a website (similar to geolocation)
 - The user must be presented with a clear indication about the website which is asking for access to keys. Access which is not authorized by the user must be forbidden.
 - sensitive operations should be possible only over secure channels (https/file/localhost)
+- https://w3c.github.io/webappsec-secure-contexts/#examples-framed
