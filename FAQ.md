@@ -24,3 +24,5 @@ Currently the easiest way is to use the debug() method like below
      </script>
 </body>
 </html>
+````
+See https://open-eid.github.io/hwcrypto.js/sign.html for a more comprehensive example of the library use.
