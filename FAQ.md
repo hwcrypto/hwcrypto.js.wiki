@@ -1,7 +1,7 @@
 # FAQ
 ### How to check the presence of signing capability
 
-Currently the easiest way is to use the debug() method like below
+The easiest way is to use the debug() method like below
 ````
 <html>
 <body>
