@@ -1,5 +1,5 @@
 # FAQ
-## How to check the presence of signing capability
+### How to check the presence of signing capability
 
 Currently the easiest way is to use the debug() method like below
 ````
