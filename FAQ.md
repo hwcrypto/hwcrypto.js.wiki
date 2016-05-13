@@ -8,17 +8,20 @@ The easiest way is to use the debug() method like below
      <script src="./hwcrypto.js"></script>
 
      <p id="p1"></p>
+     <a href="http://www.id.ee/index.php?id=36636" id="a1"</a>
 
      <script>
           window.hwcrypto.debug().then(
                 function(response) {
                      if (response.indexOf("No implementation") > -1) {
                           document.getElementById("p1").innerHTML = 
-                          "Allkirjastamise plugin ei ole installitud/lubatud";
+                          "Allkirjastamise plugin ei ole installitud või lubatud.<br> Täpsemad juhised leiate";
+                          document.getElementById("a1").innerHTML = "http://www.id.ee/index.php?id=36636";
                      }
                 },
                 function (err) {
-                     document.getElementById("p1").innerHTML = "Allkirjastamise plugin ei ole installitud/lubatud";
+                     document.getElementById("p1").innerHTML = "Allkirjastamise plugin ei ole installitud või lubatud.<br> Täpsemad juhised leiate";
+                     document.getElementById("a1").innerHTML = "http://www.id.ee/index.php?id=36636";
                 }
           );
      </script>
