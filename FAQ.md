@@ -8,7 +8,7 @@ The easiest way is to use the debug() method like below
      <script src="./hwcrypto.js"></script>
 
      <p id="p1"></p>
-     <a href="http://www.id.ee/index.php?id=36636" id="a1"</a>
+     <a href="http://www.id.ee/index.php?id=36636" id="a1"></a>
 
      <script>
           window.hwcrypto.debug().then(
