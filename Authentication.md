@@ -6,11 +6,18 @@ Having simple, web-scale implementations these days usually means omitting overl
 
 Thus it seems sensible to define an authentication scheme that relies on client-side capability of providing JWT tokens with authentication information to websites, and to define requirements for client and server side implementations.
 
+Much like the situation with online signature schemes is a messy, fragmented zoo (retired Java applets, ActiveX components, NPAPI plugins, native messaging extensions, localhost services etc, all with different interfaces on different platforms) there do exist implementations right now that implement some sort of authentication capabilities as well, but there is no visible standardization effort.
+
+The outcomes of this effort will be:
+* JS API/library exposed to websites (much like hwcrypto.js)
+* JWT family based token specification
+* reference implementation in "*-token-signing" extension/plugin platform.
+
 ## Reading materials:
+* http://www.browserauth.net/
 * [RFC 7519](https://tools.ietf.org/html/rfc7519)
 * [RFC 7800](https://tools.ietf.org/html/rfc7800)
 * https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/webcrypto2014_submission_8.pdf
-* http://www.browserauth.net/
 
 
 
