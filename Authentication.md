@@ -8,7 +8,7 @@ Thus it seems sensible to define an authentication scheme that relies on client-
 
 Much like the situation with online signature schemes is a messy, fragmented zoo (retired Java applets, ActiveX components, NPAPI plugins, native messaging extensions, localhost services etc, all with different interfaces on different platforms) there do exist implementations right now that implement some sort of authentication capabilities as well, but there is no visible standardization effort.
 
-This does make the server-side a bit more complex, but also more transparent, as the authentication step is more transparent and also more explicit than with TLS, which is often implemented in an off-load appliance.
+This does make the server-side a bit more complex, but also more transparent, as the authentication step is also more explicit than with TLS, which is often implemented implicitly in an off-load appliance and not in the application itself.
 
 The outcomes of this effort will be:
 * JS API/library exposed to websites (much like hwcrypto.js)
