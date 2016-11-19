@@ -17,6 +17,7 @@ The outcomes of this effort will be:
 
 ## Reading materials:
 * http://www.browserauth.net/
+* http://openid.net/specs/openid-connect-core-1_0.html#IDToken
 * [RFC 7519](https://tools.ietf.org/html/rfc7519)
 * [RFC 7800](https://tools.ietf.org/html/rfc7800)
 * https://www.w3.org/2012/webcrypto/webcrypto-next-workshop/papers/webcrypto2014_submission_8.pdf
