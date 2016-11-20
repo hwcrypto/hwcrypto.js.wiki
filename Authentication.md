@@ -50,6 +50,7 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 ```
 * Remark about `"iss"`: TBS, `http://self-issued.me` for OpenID compatibility?
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew
+* Remark about `"iat"`: the time of the claim MUST NOT be trusted.
 * Remark about `"sub"`: TBS, the value is informative, actual vetted identity is signed by certificate issuer and must be derived from the certificate.
 
 ## User-Agent requirements
