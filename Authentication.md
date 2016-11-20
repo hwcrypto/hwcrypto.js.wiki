@@ -46,7 +46,9 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 
 
 ### Sample token
+
 * http://kjur.github.io/jsjws/sample_verify2.html
+
 #### Header:
 ```json
 {
