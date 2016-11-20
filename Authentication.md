@@ -31,7 +31,7 @@ The outcome of this effort will be a JavaScript library/API for website develope
 xxx.authenticate('NONCEVALUE'); // returns a Promise
 ```
 ### Sample token
-Header:
+#### Header:
 ```json
 {
  "typ":"JWT",
@@ -42,7 +42,7 @@ Header:
 * Remark about `"x5c"`: OpenID Connect Core tells that "ID Tokens SHOULD NOT use the JWS or x5c Header Parameter field", but the possibility and need to relay the used certificate in the same message justifies ignoring the suggestion.
 * Remark about `"alg"`: algorithm depends on the capabilities of the card (could also be `ES256`)
 
-Payload:
+#### Payload:
 ```json
 {
  "exp":"1479621923",
