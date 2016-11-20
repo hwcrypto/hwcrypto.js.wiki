@@ -42,14 +42,14 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 {
  "exp":"1479621923",
  "iat":"1479621900",
- "aud":"https://foobar.example.com/site/",
- "iss":"TBS",
+ "aud":"https://foobar.example.com/",
+ "iss":"http://self-issued.me",
  "sub":"EE:38207162722",
  "nonce":"NONCEVALUE",
 }
 ```
-* Remark about `"iss"`: TBS, `http://self-issued.me` for OpenID compatibility?
-* Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew
+* Remark about `"iss"`: TBS, `https://self-issued.me` for OpenID compatibility?
+* Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
 * Remark about `"sub"`: TBS, the value is informative, actual vetted identity is signed by certificate issuer and must be derived from the certificate.
 
