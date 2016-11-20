@@ -42,17 +42,15 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 {
  "exp":"1479621923",
  "iat":"1479621900",
- "aud":"https://example.com/",
+ "aud":"https://foobar.example.com/site/",
  "iss":"TBS",
  "sub":"EE:38207162722",
  "nonce":"NONCEVALUE",
- "jti":"Upr5dVwBrbuXotFqQxQ8WwUORIOkydG9kpEQ1gfEsDc"
 }
 ```
 * Remark about `"iss"`: TBS, `http://self-issued.me` for OpenID compatibility?
+* Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew
 * Remark about `"sub"`: TBS, the value is informative, actual vetted identity is signed by certificate issuer and must be derived from the certificate.
-* Remark about `"jti"`: TBS, used or not, vs nonce
-* Remark about `"nonce"`: TBS
 
 ## User-Agent requirements
 * Implementations SHOULD follow CCA UX:
