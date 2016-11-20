@@ -28,7 +28,7 @@ The outcome of this effort will be a JavaScript library/API for website develope
 ## Sample usage
 ### Calling on `https://example.com/`
 ```js
-xxx.authenticate('NONCEVALUE'); // returns a Promise
+xxx.authenticate('NONCEVALUE'); // returns a Promise that resolves to a JWT token
 ```
 ### Sample token
 #### Header:
