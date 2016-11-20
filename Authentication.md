@@ -1,4 +1,5 @@
 # X509 ID token for OpenID
+## Abstract
 Most eID smart cards in European Union and elsewhere make use of a PKI with X509 certificates. User authentication with these cards is traditionally implemented via browser-facilitated TLS Client Certificate Authentication. This functionality it not always available, feasible or convenient for the user.
 
 An alternative authentication scheme is proposed, utilising the well established OpenID Connect specification for the token specification and the emerging WebExtension to implement direct support in browsers. Alternatively, mobile applications can be used.
