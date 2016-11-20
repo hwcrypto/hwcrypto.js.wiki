@@ -2,7 +2,7 @@
 ## Abstract
 Most eID smart cards in European Union and elsewhere make use of a PKI with X509 certificates. User authentication with these cards is traditionally implemented via browser-facilitated TLS Client Certificate Authentication. This functionality it not always available, feasible or convenient for the user.
 
-An alternative authentication scheme is proposed, building upon the well established OpenID Connect specificationfor the token format and the emerging WebExtension specifciation to implement support in browsers. Alternatively, mobile applications can be used as local agents.
+An alternative authentication scheme is proposed for X509 client certificates, building upon the well established OpenID Connect specification for the token format and the emerging WebExtension specifciation to implement support in browsers. Alternatively, mobile applications can be used as local agents.
 
 This specification defines the X509 ID token JWT profile, to be used by compatible User-Agents or local IdP-s.
 
