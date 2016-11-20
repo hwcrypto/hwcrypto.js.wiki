@@ -22,6 +22,17 @@ This does make the server-side a bit more complex, but also more transparent, as
 The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards with X509 certificates. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
 
 ## Sample usage session
+* User navigates to a secure origin, `https://foobar.example.com/site/`
+* Application generates a page that includes an unique session identifier
+* User clicks "Log me in" button
+* JavaScript on the websites communicates with the browser extension, to initiate the authentication for the session identifier
+* Native companion application shows the user a list of possible X509 certificates (if there are many to choose from)
+* User has the ability to cancel the authentication request or to remember the choice (and chosen certificate)
+* Any local authentication procedures are made (PIN entry etc)
+* Native companion application returns the signed X509 JWT ID Token to the browser extension
+* Browser extension calls back to the website, where the token gets posted back to the application
+* Application verifies the X509 JWT token and sets the authenticated state and identity of the session
+
 ### Calling on `https://foobar.example.com/site/`
 ```js
 hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
