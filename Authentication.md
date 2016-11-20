@@ -1,8 +1,14 @@
-# OpenID ID tokens signed with X509 smart cards inside browsers
+# X509 ID token for OpenID
+Most eID smart cards in European Union and elsewhere make use of a PKI with X509 certificates. User authentication with these cards is traditionally implemented via browser-facilitated TLS Client Certificate Authentication. This functionality it not always available, feasible or convenient for the user.
+
+An alternative authentication scheme is proposed, utilising the well established OpenID Connect specification for the token specification and the emerging WebExtension to implement direct support in browsers. Alternatively, mobile applications can be used.
+
+This specification defines the ID token JWT profile, to be used by compatible User-Agents or local IdP-s.
+
 ## Background
 For various reasons (poor UX, resistance from browser vendors, lack of support on mobile platforms, server configuration requirements etc) using TLS CCA (Client Certificate Authentication) for end-user authentication with eID smart cards is not feasible in the long run, even if this type of session establishment has desirable security properties (like implicit MITM protection).
 
-Current alternative efforts that have potential horizontal reach, seem to focus around IdP-s (3rd party service providers, OAuth etc), XML based schemes (SAML2, ISO 24727 etc), low level "PKCS#11 style API-s" or require an all-in commitment to a very different scheme like FIDO. Initiatives like WebCryptoAPI have failed to deliver, no support for existing infrastructure (hardware tokens with pre-distributed, cross-origin keys) is planned.
+Current alternative efforts that have potential horizontal reach, seem to focus around IdP-s (3rd party on-line service providers, OAuth etc), XML based schemes (SAML2, ISO 24727 etc), low level "PKCS#11 style API-s" or require an all-in commitment to a very different scheme like FIDO. Initiatives like WebCryptoAPI have failed to deliver, no support for existing infrastructure (hardware tokens with pre-distributed, cross-origin keys) is planned.
 
 Having simple, web-scale implementations means omitting overly complex architectures and XML in favour of JSON and one of the requirements for a fail-safe solution is to be able to function in a "peer to peer" fashion, without a dependence on an on-line third party.
 
