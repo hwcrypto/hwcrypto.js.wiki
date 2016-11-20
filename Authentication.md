@@ -10,7 +10,7 @@ Much like the situation with online signature schemes is a messy, fragmented zoo
 
 This does make the server-side a bit more complex, but also more transparent, as the authentication step is also more explicit than with TLS, which is often implemented implicitly in an off-load appliance and not in the application itself.
 
-The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
+The outcome of this effort will be a JavaScript library/API for website developers to call, to get browser extension generated [JWT ID tokens](http://openid.net/specs/openid-connect-core-1_0.html#IDToken), signed by PKI eID smart cards with X509 certificates. Similar tokens could be issued by a locally running [self-hosted OpenID Connect provider](http://openid.net/specs/openid-connect-core-1_0.html#SelfIssued)
 
 
 ## Reading materials:
@@ -39,9 +39,8 @@ Header:
  "x5c":{"aslkdjasldjalskdjalksdjlaksjdalksjdlaksjd"}
 }
 ```
-* Remark about `"x5c"`: OpenID Connect Core tells that "ID Tokens SHOULD NOT use the JWS or x5c Header Parameter field" but the possibility and need to relay the used certificate in the same message justifies ignoring the recommendation.
-
-
+* Remark about `"x5c"`: OpenID Connect Core tells that "ID Tokens SHOULD NOT use the JWS or x5c Header Parameter field", but the possibility and need to relay the used certificate in the same message justifies ignoring the suggestion.
+* Remark about `"alg"`: algorithm depends on the capabilities of the card (could also be `ES256`)
 
 Payload:
 ```json
@@ -56,6 +55,6 @@ Payload:
 }
 ```
 * Remark about `"iss"`: TBS, http://self-issued.me for OpenID compatibility?
-* Remark about `"sub"`: TBS, 
+* Remark about `"sub"`: TBS, the value is informative, actual vetted identity is signed by certificate issuer.
 * Remark about `"jti"`: TBS, used or not, vs nonce
 * Remark about `"nonce"`: TBS
