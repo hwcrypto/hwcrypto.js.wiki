@@ -74,7 +74,9 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 * Remark about `"iss"`: TBS, `https://self-issued.me` for OpenID compatibility?
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
-* Remark about `"sub"`: TBS, the value is informative, actual vetted identity is signed by certificate issuer and must be derived from the certificate.
+* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate.
+* Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer.
+
 
 ## User-Agent requirements
 * Implementations SHOULD follow CCA UX:
