@@ -47,7 +47,8 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 
 
 ### Sample token
-* Token format is based on [OpenID Connect ID Token](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) with refinements in header fields and allowed semantics of the token fields.
+* Token format is based on [OpenID Connect ID Token](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) with refinements in header fields and allowed semantics of the token fields. All fields required by ID Token are present for compatibility, but the interpretation of the fields differs.
+* The main value of the token is the combination of `x5c` + `aud` + `nonce` + signature; `iat`, `exp`, `iss` and `sub` provide additional filtering capabilities and are only present for compatibility with OpenID ID Token
 * For debugging: http://kjur.github.io/jsjws/sample_verify2.html
 
 #### Header:
@@ -72,10 +73,10 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
  "nonce": "NONCEVALUE",
 }
 ```
-* Remark about `"iss"`: TBS, `https://self-issued.me` for OpenID compatibility?
+* Remark about `"iss"`: TBS, ~~~`https://self-issued.me` for OpenID compatibility?~~~
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
-* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate.
+* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate. SHOULD BE base64url(sha256(der(x5c)))
 * Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer. MUST be the full origin with path, UI SHOULD display the full path but MAY only use the origin part (domain)
 
 
