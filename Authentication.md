@@ -46,8 +46,8 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 
 
 ### Sample token
-
-* http://kjur.github.io/jsjws/sample_verify2.html
+* Token format is based on [OpenID Connect ID Token](http://openid.net/specs/openid-connect-core-1_0.html#IDToken) with refinements in header fields and allowed semantics of the token fields.
+* For debugging: http://kjur.github.io/jsjws/sample_verify2.html
 
 #### Header:
 ```json
