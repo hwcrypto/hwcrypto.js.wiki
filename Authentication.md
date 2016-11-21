@@ -73,7 +73,7 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
  "nonce": "NONCEVALUE",
 }
 ```
-* Remark about `"iss"`: TBS, ~~~`https://self-issued.me` for OpenID compatibility?~~~
+* Remark about `"iss"`: TBS, ~~`https://self-issued.me` for OpenID compatibility?~~
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
 * Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate. SHOULD BE base64url(sha256(der(x5c)))
