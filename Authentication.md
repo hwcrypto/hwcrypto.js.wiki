@@ -60,7 +60,7 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 }
 ```
 * Remark about `"alg"`: algorithm depends on the capabilities of the card (e.g. MAY be `ES256` or any other algorithm mentioned in [JWA section 3.1](https://tools.ietf.org/html/rfc7518#section-3.1)). A list of REQUIRED algorithms will be specified.
-* Remark about `"x5c"`: while OpenID Connect Core tells that "ID Tokens SHOULD NOT use the JWS x5c Header Parameter field", the possibility and need to relay the used certificate in the same message justifies ignoring the suggestion.
+* Remark about `"x5c"`: according to [JWS section 4.1.6](https://tools.ietf.org/html/rfc7515#section-4.1.6). While OpenID Connect Core section 2 tells that "ID Tokens SHOULD NOT use the JWS x5c Header Parameter field", the possibility and need to relay the used certificate in the same message justifies ignoring the suggestion.
 
 #### Payload:
 ```json
@@ -76,8 +76,8 @@ hwcrypto.authenticate('NONCEVALUE'); // returns a Promise
 * Remark about `"iss"`: TBS, ~~`https://self-issued.me` for OpenID compatibility?~~
 * Remark about `"exp"`: recommended value is 5 minutes. Care must be taken with TZ and clock skew of client machines
 * Remark about `"iat"`: the time of the claim MUST NOT be trusted.
-* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate. SHOULD BE base64url(sha256(der(x5c)))
-* Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer. MUST be the full origin with path, UI SHOULD display the full path but MAY only use the origin part (domain)
+* Remark about `"sub"`: TBS, the value is informative and MUST NOT be used for authentication purposes, actual vetted identity is signed by certificate issuer and MUST be extracted from the certificate subject. SHOULD be `base64url(sha256(der(x5c[0])))`
+* Remark about `"aud"`: the origin of the website that initiated the authentication request. MUST be validated by consumer. MUST be the full origin with path (TBS, depends on WebExtensions postMessage source), UI SHOULD display the full path but MAY only use the origin part (domain)
 
 
 ## User-Agent requirements
