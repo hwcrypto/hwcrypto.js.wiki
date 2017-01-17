@@ -1,0 +1,46 @@
+# Background
+Different backends can be divided into generic categories:
+
+ 1. In-process browser plugins that contain all of the functionality
+   * NPAPI, PEPPER, BHO/ActiveX
+   * Being deprecated by all modern versions and not available on mobiles
+ 2. Browser extension + native messaging
+   * The modern choice for desktops, works on Chrome, Opera, Firefox 50+ and MS Edge*
+   * Most of the juice is implemented in a native app.
+   * Small JS shim for communication OR injected into DOM
+ 3. `localhost` RPC
+   * WebSockets and HTTP(S) transports
+   * Various RPC mechanisms based on HTTP (POST callbacks with XML, JSON etc)
+   * Small JS shim for communication
+ 4. Platform-specific hacks and others
+   * Android Intents, URL handlers + POST callbacks etc
+   * Small JS shims for communicatin
+
+# Survey
+## Usable for signing and/or authentication*
+ * hwcrypto-webextension (~~[chrome-token-signing](https://github.com/open-eid/chrome-token-signing)~~)
+   * type 2
+ * [browser-token-signing](https://github.com/open-eid/browser-token-signing)
+   * type 1
+   * NPAPI and BHO
+   * PKCS#11 and 
+ * SCS
+   * type 3
+   * https://developer.fineid.fi/scs/
+ * SignWise
+   * type 1, type 2
+   * https://portal.signwise.org/p/about/web-browser-module
+## General purpose / low level
+ * SConnect (Chrome and also others)
+   * https://chrome.google.com/webstore/detail/sconnect/mjhbkkaddmmnkghdnnmkjcgpphnopnfk
+   * Proprietary / not (really) public
+   * http://www.sconnect.com/extensions/ and http://www.sconnect.com/FAQ
+   * Marketing materials suggest low level APDU interface
+ * Morpho SmartCard Access (Chrome)
+   * https://chrome.google.com/webstore/detail/morpho-smartcard-access/eanapcfllikglcmjjboogimjjodcakgp
+   * Proprietary / not public
+   * Extension source suggests low level 7816 approach
+ * [WebCard](https://github.com/cardid/WebCard)
+   * Built with FireBreath
+   * PC/SC API exposed via JS
+## Others
