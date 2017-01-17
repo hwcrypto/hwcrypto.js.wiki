@@ -30,7 +30,9 @@ Different backends can be divided into generic types:
  * SignWise
    * type 1, type 2
    * https://portal.signwise.org/p/about/web-browser-module
+
 ## General purpose / low level
+
  * SConnect (Chrome and also others)
    * https://chrome.google.com/webstore/detail/sconnect/mjhbkkaddmmnkghdnnmkjcgpphnopnfk
    * Proprietary / not (really) public
@@ -43,4 +45,5 @@ Different backends can be divided into generic types:
  * [WebCard](https://github.com/cardid/WebCard)
    * Built with FireBreath
    * PC/SC API exposed via JS
+
 ## Others
