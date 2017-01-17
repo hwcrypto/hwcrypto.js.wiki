@@ -1,5 +1,5 @@
 # Background
-Different backends can be divided into generic categories:
+Different backends can be divided into generic types:
 
  1. In-process browser plugins that contain all of the functionality
    * NPAPI, PEPPER, BHO/ActiveX
