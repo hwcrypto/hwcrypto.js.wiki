@@ -11,9 +11,10 @@ Different real-life backends for commodity browsers (the likes of Chrome, IE, Ed
    * Website - browser - extension - native component - card
    * Small JS shim for communication OR (often) injected into DOM
  3. free-form "localhost RPC"
-   * Standalone application providing Web interfaces on ports bound to localhost interface
+   * Standalone application providing Web services on ports bound to localhost interface
    * WebSockets and HTTP(S) transports
    * Various RPC mechanisms based on HTTP (POST callbacks with XML, JSON etc)
+   * Limited by [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS)
    * Small JS shim for communication
  4. Platform-specific hacks and others
    * Android Intents, URL handlers, POST callbacks etc
