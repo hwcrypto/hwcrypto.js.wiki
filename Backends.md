@@ -5,12 +5,12 @@ Different real-life backends for commodity browsers (the likes of Chrome, IE, Ed
    * NPAPI, PEPPER, BHO/ActiveX
    * Being deprecated by all modern browser versions and not available on mobiles
    * Flow: website - browser - plugin - card
- 2. Browser extension + native messaging ([Chrome](https://developer.chrome.com/extensions/nativeMessaging), [Firefox](https://wiki.mozilla.org/WebExtensions/Native_Messaging), [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/api-support/extension-api-roadmap/), [Opera](https://dev.opera.com/extensions/message-passing/))
-   * The modern choice for desktops, works on Chrome, Opera, Firefox 50+ and MS Edge*
+ 2. Browser facilitated native app communication
+   * Native Messaging - the modern choice for desktops: ([Chrome](https://developer.chrome.com/extensions/nativeMessaging), [Firefox](https://wiki.mozilla.org/WebExtensions/Native_Messaging), [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/api-support/extension-api-roadmap/), [Opera](https://dev.opera.com/extensions/message-passing/))
    * Most of the juice is implemented in a native app, extension provides discovery, execution and message forwarding
    * Website - browser - extension - native component - card
    * Small JS shim for communication OR (often) injected into DOM
- 3. `localhost` RPC
+ 3. free-form "localhost RPC"
    * Standalone application providing Web interfaces on ports bound to localhost interface
    * WebSockets and HTTP(S) transports
    * Various RPC mechanisms based on HTTP (POST callbacks with XML, JSON etc)
