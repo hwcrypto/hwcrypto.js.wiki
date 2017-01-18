@@ -1,20 +1,22 @@
 # Background
-Different backends can be divided into generic types:
+Different real-life backends can be divided into generic types:
 
  1. In-process browser plugins that contain all of the functionality
    * NPAPI, PEPPER, BHO/ActiveX
-   * Being deprecated by all modern versions and not available on mobiles
- 2. Browser extension + native messaging
+   * Being deprecated by all modern browser versions and not available on mobiles
+   * Website - browser - plugin - card
+ 2. Browser extension + native messaging ([Chrome](https://developer.chrome.com/extensions/nativeMessaging), [Firefox](https://wiki.mozilla.org/WebExtensions/Native_Messaging), [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/documentation/extensions/api-support/extension-api-roadmap/), [Opera](https://dev.opera.com/extensions/message-passing/))
    * The modern choice for desktops, works on Chrome, Opera, Firefox 50+ and MS Edge*
-   * Most of the juice is implemented in a native app.
+   * Most of the juice is implemented in a native app, extension provides discovery and execution
+   * Website - browser - extension - native component - card
    * Small JS shim for communication OR injected into DOM
  3. `localhost` RPC
    * WebSockets and HTTP(S) transports
    * Various RPC mechanisms based on HTTP (POST callbacks with XML, JSON etc)
    * Small JS shim for communication
  4. Platform-specific hacks and others
-   * Android Intents, URL handlers + POST callbacks etc
-   * Small JS shims for communicatin
+   * Android Intents, URL handlers, POST callbacks etc
+   * Small JS shims for communication
 
 # Survey
 ## Usable for signing and/or authentication*
