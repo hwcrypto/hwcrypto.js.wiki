@@ -1,10 +1,23 @@
 # hwcrypto.js developer portal
 
-## Using hwcrypto.js
+## Library integrator: using hwcrypto.js
  * The library provides the `hwcrypto` object with a set of functions, as described in the [[API]] doc
  * There is also a small [[FAQ]] and [[BestPractices]] document
 
-## Releasing & publishing
+### Dependencies
+- `Promise`
+  - [Can I use](http://caniuse.com/#feat=promises)
+  - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+    - [Polyfill1](https://github.com/getify/native-promise-only)
+    - [Polyfill2](https://github.com/jakearchibald/es6-promise)
+- `Uint8Array`
+ - [Can I use](http://caniuse.com/#feat=typedarrays)
+ - [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array)
+- WebCrypto recommended
+ - [Can I use](http://caniuse.com/#feat=cryptography)
+ - [MDN](https://developer.mozilla.org/en-US/docs/Web/API/Crypto)
+
+## Library developer: releasing & publishing
  * The main publishing point is Github
  * Releasing is manual, released (generated) files are also version controlled in the same repository (for Bower to work from the same repo)
  * Released files are published in the tagged commit and by Travis in the Github release
