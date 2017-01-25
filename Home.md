@@ -32,6 +32,7 @@ The purpose is to demonstrate the feasibility of a single unified API via differ
 
 ## Todo and notes
 - Enrich API with [WebIDL](http://www.w3.org/TR/WebIDL)
+- Make sure https://www.w3.org/2001/tag/doc/promises-guide is followed
 - Investigate https://www.w3.org/TR/webcrypto-key-discovery/
 - communicate to http://html5apps-project.eu/standards-coordination/
 - integrate localhost services, like 
