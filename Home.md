@@ -1,54 +1,31 @@
-# EID-WEB-TF
-> Task Force for smart card based eID usage on the Web with Desktop and Mobile devices.
+# hwcrypto.js developer portal
 
-Contact point: Martin Paljak martin.paljak@ria.ee
+## Using hwcrypto.js
+ * The library provides the `hwcrypto` object with a set of functions, as described in the [[API]] doc
+ * There is also a small [[FAQ]] and [[BestPractices]] document
 
-Target: a [polyfill](https://remysharp.com/2010/10/08/what-is-a-polyfill) for PKI smart card access in modern user agents (in addition to TSL Client Certificate Authentication) for daily operations which are not in scope for WebCryptoAPI: ([signing](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_data_using_a_smart_card), [authentication](http://www.w3.org/2012/webcrypto/wiki/Use_Cases#Signing_an_authentication_challenge) etc). This means a modern, asynchronous ([Promises](http://www.html5rocks.com/en/tutorials/es6/promises/)) API with sufficiently generic yet applicable approach. Relates to [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/) and [WebCrypto.Next](http://www.w3.org/2012/webcrypto/webcrypto-next-workshop/) but is meant for use with existing credentials and existing browsers and due to the nature of centrally issued credentials, ignoring [SOP (Same Origin Policy)](https://www.w3.org/Security/wiki/Same_Origin_Policy). Only use of pre-issued credentials, no provisioning like with [&lt;keygen&gt;](http://www.w3.org/TR/html-markup/keygen.html). The abstraction level exposed to application developer is WebCrytoAPI layer, not [APDU](http://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit) layer.
+## Releasing & publishing
+ * The main publishing point is Github
+ * Releasing is manual, released (generated) files are also version controlled in the same repository (for Bower to work from the same repo)
+ * Released files are published in the tagged commit and by Travis in the Github release
+ * Versioning follows semantic versioning
+ * Release tags are signed
 
+## History
 
-## Deliverable 1 - [[JavaScript API|ModernAPI]]
-- as supposed to be used by application developers
-- described with [WebIDL](http://www.w3.org/TR/WebIDL)
-- borrow from WebCryptoAPI to be "similar in spirit"
-- borrow from [webcrypto-keydiscovery](https://dvcs.w3.org/hg/webcrypto-keydiscovery/raw-file/tip/Overview.html)
-- communicate to http://html5apps-project.eu/standards-coordination/
-
-## Deliverable 2 - Reference implementation
-- [[hwcrypto.js]] providing the polyfill for a bunch of existing implementations:
-  - Browser plugins with [[LegacyAPI]]
-    - NPAPI (browser-token-signing)
-    - IE BHO
-    - Google Native Messaging (chrome-token-signing)
-  - localhost services
-    - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
-    - German [TR-03124](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03124/index_htm.html) ?
-  - Other plugins (POC)
-    - [[SignWiseAPI]] (application/x-signwiseplugin and Chrome extension)
-   - APDU interfaces (POC)
-    - [WebCard](https://github.com/cardid/WebCard) (application/x-webcard)?
+Relates to [WebCryptoAPI](http://www.w3.org/TR/WebCryptoAPI/) and [WebCrypto.Next](http://www.w3.org/2012/webcrypto/webcrypto-next-workshop/) but is meant for use with existing credentials and existing browsers and due to the nature of centrally issued credentials, ignoring [SOP (Same Origin Policy)](https://www.w3.org/Security/wiki/Same_Origin_Policy). Only use of pre-issued credentials, no provisioning like with [&lt;keygen&gt;](http://www.w3.org/TR/html-markup/keygen.html). The abstraction level exposed to application developer is WebCrytoAPI level, not [APDU](http://en.wikipedia.org/wiki/Smart_card_application_protocol_data_unit) level.
 
 The purpose is to demonstrate the feasibility of a single unified API via different "browser-penetration" components.
 
-## Deliverable 3 - Sample application
-- [`sign.html`](https://open-eid.github.io/hwcrypto.js/sign.html) ([source](https://github.com/open-eid/hwcrypto.js/blob/gh-pages/sign.html)) which demonstrates successful "give signature" operation with at least
-  - Cards
-    - Estonian eID
-    - Finnish eID
-      - probably also: Latvian, Lithuanian, Belgian, Spanish, Portuguese
-  - Platforms
-    - Windows (7, 8)
-    - OSX (10.9, 10.10)
-    - Linux (Ubuntu latest/LTS, Fedora latest)
-    - Android (KitKat, Lollipop)
-  - Browsers
-    - Firefox
-    - Chrome
-    - IE
-    - Safari
-  - Technology bridges
-    - NPAPI ([[LegacyAPI]] and possibly [[SignWiseAPI]])
-    - Chrome Native Messaging ([[LegacyAPI]] and possibly [[SignWiseAPI]])
-    - SCS
+## Todo and notes
+- Enrich API with [WebIDL](http://www.w3.org/TR/WebIDL)
+- Investigate https://www.w3.org/TR/webcrypto-key-discovery/
+- communicate to http://html5apps-project.eu/standards-coordination/
+- integrate localhost services, like 
+    - [SCS](http://www.omatpysakit.fi/tester/) ([Specification PDF](http://www.omatpysakit.fi/tester/HTML5-and-Digital-Signatures-2014-10-13.pdf)) from Finland
+    - German [TR-03124](https://www.bsi.bund.de/DE/Publikationen/TechnischeRichtlinien/tr03124/index_htm.html) ?
+- Other plugins
+    - [[Backends-SignWiseAPI]] (application/x-signwiseplugin and Chrome extension)
 
 ## On-host components
 - Some "native" code needs to be present on the host platform for talking to the hardware, be it a browser plugin or local web service or browser itself or something else. The implementation details are left to component developers but generic implementation suggestions are given and the adapter framework described. The purpose of the API is to provide for "portable web code".
