@@ -26,7 +26,7 @@ Asks the user to choose a certificate from the list of available smart card cert
 | `options` | | |
 | --- | --- | --- |
 | string | (optional) `lang` | UI language hint (ISO 639-1 code) |
-| object | (optional) `filter` | TBD - filter for the certificate selection |
+| object | (optional) `filter` |  `filter` filter certificates with non-repudiation key usage |
 
 UI language (like "en" or "et") support in implementations can vary and the hint can be ignored, e.g. the actual UI language might be platform or browser default.
 
