@@ -124,7 +124,7 @@ See also:
 ```javascript
 // NB! This sample uses the legacy `hex` property!
 window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
-   // Do something with the certificate, like prepare the hash to be signed
+   // Do something in the server side with the certificate, like prepare the hash to be signed and return to plugin
    var hash = calculateSHA256SignatureHashAsHexForCertificate(certificate.hex);
    // Now sign the hash
    window.hwcrypto.sign(certificate, {type: 'SHA-256', hex: hash}, {lang: 'en'}).then(function(signature) {
