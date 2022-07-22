@@ -14,7 +14,7 @@
 ----
 
 ## getCertificate
-`Promise window.hwcrypto.getCertificate(object options)`
+`Promise window.aigotpdf.getCertificate(object options)`
 
 Asks the user to choose a certificate from the list of available smart card certificates. The supplied filter can be used to limit the list of certificates based on type, issuer etc.
 
@@ -43,7 +43,7 @@ Represents a X509 certificate and also works as an *opaque handle* to the chosen
 
 
 ## sign
-`Promise window.hwcrypto.sign(object certificate, object hash, object options)`
+`Promise window.aigotpdf.sign(object certificate, object hash, object options)`
 
 Signs the plain input hash (no hash OID in the hash value) with the private key associated with the certificate (which MUST be acquired with a call to `getCertificate()`)
 
@@ -83,12 +83,12 @@ See also:
 These functions are described only for developer convenience but the presence and stability of these functions is not guaranteed.
 
 ## debug
-`Promise<String> window.hwcrypto.debug()`
+`Promise<String> window.aigotpdf.debug()`
 
-Resolves to a string with relevant information about the API implementation (hwcrypto.js version), effective backend and its version.
+Resolves to a string with relevant information about the API implementation (aigotpdf.js version), effective backend and its version.
 
 ## use 
-`Promise<Boolean> window.hwcrypto.use(string backend)`
+`Promise<Boolean> window.aigotpdf.use(string backend)`
 
 Tries to use specific backend. The details and result of this function are implementation-specific. Calling with `null` or `"auto"` does the default, which is autodetection. This MUST be called before using any of the public methods.
 
@@ -115,18 +115,18 @@ See also:
 # Usage
 - if you expect your users to have browsers without Promise support (IE < 11), include a polyfill
   - For example https://github.com/getify/native-promise-only
-- include hwcrypto.js in your website
+- include aigotpdf.js in your website
 ```html
-<script src="hwcrypto.js"></script>
+<script src="aigotpdf.js"></script>
 ```
 - fetch the certificate and sign with it
 ```javascript
 // NB! This sample uses the legacy `hex` property!
-window.hwcrypto.getCertificate({lang: 'en'}).then(function(certificate) {
+window.aigotpdf.getCertificate({lang: 'en'}).then(function(certificate) {
    // Do something with the certificate, like prepare the hash to be signed
    var hash = calculateSHA256SignatureHashAsHexForCertificate(certificate.hex);
    // Now sign the hash
-   window.hwcrypto.sign(certificate, {type: 'SHA-256', hex: hash}, {lang: 'en'}).then(function(signature) {
+   window.aigotpdf.sign(certificate, {type: 'SHA-256', hex: hash}, {lang: 'en'}).then(function(signature) {
       // Do something with the signature
       storeSignature(signature.hex);
    }, function(error) {
