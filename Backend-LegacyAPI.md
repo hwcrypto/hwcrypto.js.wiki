@@ -1,7 +1,7 @@
 **NB!** This page is not to be used as a reference documentation or for creating web applications, it is here for purely historical and concentrated informational purposes.
 
 # Current NPAPI-style plugins
-- As implemented by: https://github.com/leoztalk/aigotpdf/aigotpdf
+- As implemented by: https://github.com/open-eid/browser-token-signing
 - MIME type: `application/x-digidoc`
 - Synchronous interface.
 - Talk via various backends to supported tokens (PKCS#11 and CryptoAPI)
@@ -42,7 +42,7 @@ Signs the `hash` with the certificate with the specified `id`.
 
 
 # Chrome Native Messaging extension
-- As implemented by: https://github.com/leoztalk/aigotpdf/aigotpdf
+- As implemented by: https://github.com/open-eid/browser-token-signing
 
 Native Messaging provides the same API but with success/failure callbacks appended to function signatures and the functionality hidden behind a `IdCardPluginHandler(lang)` class:
 - `plugin = IdCardPluginHandler('est');`
@@ -52,7 +52,7 @@ Native Messaging provides the same API but with success/failure callbacks append
 
 
 ## Error codes
-(see also: [[aigotpdf.js#error-handling]])
+(see also: [[hwcrypto.js#error-handling]])
 - 1: cancelled
 - 2: no certificate (if called with incorrect certificate ID. Means "invalid argument")
 - 4: PIN blocked (or "Crypto API error", BHO only)
